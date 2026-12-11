@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "karachi-forecast"
+version = "0.1.0"
+description = "24-hour weather and US-EPA AQI forecasting pipeline for Karachi with Hopsworks, LangGraph, and Streamlit."
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

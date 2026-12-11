@@ -1,0 +1,43 @@
+name: Hourly Feature & Agent Pipeline
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  hourly-pipeline:
+    runs-on: ubuntu-latest
+    env:
+      CITY_NAME: Karachi
+      COUNTRY_CODE: PK
+      CITY_LAT: "24.8607"
+      CITY_LON: "67.0011"
+      TIMEZONE: Asia/Karachi
+      OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+      AQICN_API_TOKEN: ${{ secrets.AQICN_API_TOKEN }}
+      HOPSWORKS_API_KEY: ${{ secrets.HOPSWORKS_API_KEY }}
+      HOPSWORKS_PROJECT: ${{ secrets.HOPSWORKS_PROJECT }}
+      HOPSWORKS_HOST: ${{ secrets.HOPSWORKS_HOST }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GROQ_MODEL: llama-3.3-70b-versatile
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run hourly ingestion and feature engineering
+        run: python scripts/run_feature_pipeline.py
+      - name: Run LangGraph forecast, alert, report, and drift agents
+        run: python scripts/run_agents.py

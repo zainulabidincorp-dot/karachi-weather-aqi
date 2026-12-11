@@ -1,0 +1,42 @@
+name: Daily Model Training Pipeline
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Trigger reason (manual or drift_detected)"
+        required: false
+        default: "manual"
+
+permissions:
+  contents: write
+
+jobs:
+  train-models:
+    runs-on: ubuntu-latest
+    env:
+      CITY_NAME: Karachi
+      COUNTRY_CODE: PK
+      CITY_LAT: "24.8607"
+      CITY_LON: "67.0011"
+      TIMEZONE: Asia/Karachi
+      OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+      HOPSWORKS_API_KEY: ${{ secrets.HOPSWORKS_API_KEY }}
+      HOPSWORKS_PROJECT: ${{ secrets.HOPSWORKS_PROJECT }}
+      HOPSWORKS_HOST: ${{ secrets.HOPSWORKS_HOST }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Refresh recent observations if feature store is empty
+        run: python scripts/run_feature_pipeline.py
+      - name: Train multi-family models and refresh EDA/SHAP/LIME
+        run: python scripts/run_training.py

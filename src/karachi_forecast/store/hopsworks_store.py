@@ -38,11 +38,18 @@ class HopsworksStore(FeatureStoreBackend):
             return self._project, self._fs, self._mr
         import hopsworks
 
-        self._project = hopsworks.login(
-            api_key_value=self.settings.hopsworks_api_key,
-            project=self.settings.hopsworks_project,
-            host=self.settings.hopsworks_host,
-        )
+        try:
+            self._project = hopsworks.login(
+                api_key_value=self.settings.hopsworks_api_key,
+                project=self.settings.hopsworks_project,
+                host=self.settings.hopsworks_host,
+            )
+        except Exception:
+            self._project = hopsworks.login(
+                api_key_value=self.settings.hopsworks_api_key,
+                project=self.settings.hopsworks_project.lower(),
+                host=self.settings.hopsworks_host,
+            )
         self._fs = self._project.get_feature_store()
         self._mr = self._project.get_model_registry()
         return self._project, self._fs, self._mr

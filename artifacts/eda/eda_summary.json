@@ -1,14 +1,14 @@
 {
-  "total_hours": 2182,
+  "total_hours": 2183,
   "start_utc": "2026-09-23 00:00:00+00:00",
-  "end_utc": "2026-12-22 21:00:00+00:00",
+  "end_utc": "2026-12-22 22:00:00+00:00",
   "imputed_rows": 0,
   "imputed_pct": 0.0,
   "summary_stats": {
     "aqi": {
-      "count": 2182,
-      "mean": 97.34,
-      "std": 22.77,
+      "count": 2183,
+      "mean": 97.343,
+      "std": 22.765,
       "min": 60.0,
       "p25": 81.0,
       "median": 93.0,
@@ -17,18 +17,18 @@
       "skew": 1.151
     },
     "temperature_c": {
-      "count": 2182,
-      "mean": 26.469,
-      "std": 4.186,
+      "count": 2183,
+      "mean": 26.465,
+      "std": 4.19,
       "min": 14.9,
       "p25": 23.8,
       "median": 26.7,
       "p75": 29.2,
       "max": 36.9,
-      "skew": -0.104
+      "skew": -0.107
     },
     "precipitation_mm": {
-      "count": 2182,
+      "count": 2183,
       "mean": 0.002,
       "std": 0.036,
       "min": 0.0,
@@ -36,88 +36,88 @@
       "median": 0.0,
       "p75": 0.0,
       "max": 1.5,
-      "skew": 35.018
+      "skew": 35.026
     },
     "rain_probability_pct": {
-      "count": 2182,
-      "mean": 4.214,
-      "std": 10.904,
+      "count": 2183,
+      "mean": 4.212,
+      "std": 10.902,
       "min": 0.0,
       "p25": 0.0,
       "median": 0.0,
       "p75": 4.2,
       "max": 85.0,
-      "skew": 5.417
+      "skew": 5.418
     },
     "humidity_pct": {
-      "count": 2182,
-      "mean": 59.002,
-      "std": 22.863,
+      "count": 2183,
+      "mean": 58.984,
+      "std": 22.872,
       "min": 10.0,
       "p25": 39.0,
       "median": 62.0,
       "p75": 80.0,
       "max": 99.0,
-      "skew": -0.242
+      "skew": -0.241
     },
     "uv_index": {
-      "count": 2182,
-      "mean": 2.235,
+      "count": 2183,
+      "mean": 2.234,
       "std": 3.07,
       "min": 0.0,
       "p25": 0.0,
       "median": 0.0,
       "p75": 4.55,
       "max": 9.91,
-      "skew": 0.997
+      "skew": 0.998
     },
     "wind_speed_kmh": {
-      "count": 2182,
-      "mean": 8.758,
-      "std": 3.51,
+      "count": 2183,
+      "mean": 8.754,
+      "std": 3.511,
       "min": 0.3,
       "p25": 6.3,
       "median": 8.5,
       "p75": 10.8,
       "max": 19.9,
-      "skew": 0.477
+      "skew": 0.478
     },
     "wind_direction_deg": {
-      "count": 2182,
-      "mean": 213.194,
-      "std": 109.059,
+      "count": 2183,
+      "mean": 213.178,
+      "std": 109.073,
       "min": 0.0,
       "p25": 117.0,
       "median": 253.0,
       "p75": 287.0,
       "max": 359.0,
-      "skew": -0.762
+      "skew": -0.76
     },
     "pm2_5": {
-      "count": 2182,
-      "mean": 33.45,
-      "std": 14.976,
+      "count": 2183,
+      "mean": 33.455,
+      "std": 14.974,
       "min": 8.6,
       "p25": 23.5,
       "median": 30.4,
       "p75": 39.6,
       "max": 111.8,
-      "skew": 1.646
+      "skew": 1.645
     },
     "pm10": {
-      "count": 2182,
-      "mean": 51.803,
-      "std": 26.164,
+      "count": 2183,
+      "mean": 51.8,
+      "std": 26.158,
       "min": 12.9,
       "p25": 34.7,
       "median": 45.8,
       "p75": 61.7,
       "max": 241.2,
-      "skew": 2.11
+      "skew": 2.111
     },
     "surface_pressure_hpa": {
-      "count": 2182,
-      "mean": 1013.866,
+      "count": 2183,
+      "mean": 1013.867,
       "std": 3.256,
       "min": 1003.2,
       "p25": 1012.4,
@@ -134,10 +134,10 @@
       "temperature_c": 24.43,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 3.25,
-      "humidity_pct": 70.11,
+      "humidity_pct": 70.09,
       "uv_index": 0.0,
       "wind_speed_kmh": 8.4,
-      "wind_direction_deg": 237.57
+      "wind_direction_deg": 237.69
     },
     {
       "hour_pkt": 1,
@@ -145,10 +145,10 @@
       "temperature_c": 24.01,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 3.25,
-      "humidity_pct": 71.74,
+      "humidity_pct": 71.7,
       "uv_index": 0.0,
-      "wind_speed_kmh": 8.48,
-      "wind_direction_deg": 236.66
+      "wind_speed_kmh": 8.47,
+      "wind_direction_deg": 236.8
     },
     {
       "hour_pkt": 2,
@@ -156,21 +156,21 @@
       "temperature_c": 23.66,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 3.81,
-      "humidity_pct": 72.58,
+      "humidity_pct": 72.57,
       "uv_index": 0.0,
-      "wind_speed_kmh": 8.43,
-      "wind_direction_deg": 221.16
+      "wind_speed_kmh": 8.42,
+      "wind_direction_deg": 221.27
     },
     {
       "hour_pkt": 3,
-      "aqi": 96.86,
-      "temperature_c": 23.42,
+      "aqi": 96.93,
+      "temperature_c": 23.34,
       "precipitation_mm": 0.0,
-      "rain_probability_pct": 3.94,
-      "humidity_pct": 73.64,
+      "rain_probability_pct": 3.9,
+      "humidity_pct": 73.34,
       "uv_index": 0.0,
-      "wind_speed_kmh": 8.54,
-      "wind_direction_deg": 222.42
+      "wind_speed_kmh": 8.52,
+      "wind_direction_deg": 220.22
     },
     {
       "hour_pkt": 4,
@@ -318,13 +318,13 @@
     {
       "hour_pkt": 17,
       "aqi": 98.08,
-      "temperature_c": 29.44,
+      "temperature_c": 29.45,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 4.07,
-      "humidity_pct": 45.12,
+      "humidity_pct": 45.1,
       "uv_index": 2.39,
-      "wind_speed_kmh": 10.91,
-      "wind_direction_deg": 239.23
+      "wind_speed_kmh": 10.9,
+      "wind_direction_deg": 239.64
     },
     {
       "hour_pkt": 18,
@@ -332,10 +332,10 @@
       "temperature_c": 27.91,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 3.33,
-      "humidity_pct": 52.33,
+      "humidity_pct": 52.29,
       "uv_index": 0.53,
-      "wind_speed_kmh": 10.05,
-      "wind_direction_deg": 248.04
+      "wind_speed_kmh": 10.04,
+      "wind_direction_deg": 248.24
     },
     {
       "hour_pkt": 19,
@@ -343,10 +343,10 @@
       "temperature_c": 26.98,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 2.07,
-      "humidity_pct": 58.23,
+      "humidity_pct": 58.19,
       "uv_index": 0.01,
-      "wind_speed_kmh": 8.76,
-      "wind_direction_deg": 251.76
+      "wind_speed_kmh": 8.75,
+      "wind_direction_deg": 251.84
     },
     {
       "hour_pkt": 20,
@@ -354,10 +354,10 @@
       "temperature_c": 26.34,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 2.65,
-      "humidity_pct": 62.09,
+      "humidity_pct": 62.08,
       "uv_index": 0.0,
       "wind_speed_kmh": 8.1,
-      "wind_direction_deg": 255.14
+      "wind_direction_deg": 255.2
     },
     {
       "hour_pkt": 21,
@@ -365,10 +365,10 @@
       "temperature_c": 25.78,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 2.64,
-      "humidity_pct": 64.91,
+      "humidity_pct": 64.88,
       "uv_index": 0.0,
       "wind_speed_kmh": 8.11,
-      "wind_direction_deg": 255.88
+      "wind_direction_deg": 256.08
     },
     {
       "hour_pkt": 22,
@@ -376,10 +376,10 @@
       "temperature_c": 25.29,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 3.37,
-      "humidity_pct": 66.81,
+      "humidity_pct": 66.77,
       "uv_index": 0.0,
       "wind_speed_kmh": 8.05,
-      "wind_direction_deg": 246.48
+      "wind_direction_deg": 246.75
     },
     {
       "hour_pkt": 23,
@@ -387,10 +387,10 @@
       "temperature_c": 25.04,
       "precipitation_mm": 0.0,
       "rain_probability_pct": 3.27,
-      "humidity_pct": 67.76,
+      "humidity_pct": 67.73,
       "uv_index": 0.0,
-      "wind_speed_kmh": 7.87,
-      "wind_direction_deg": 240.99
+      "wind_speed_kmh": 7.86,
+      "wind_direction_deg": 241.12
     }
   ],
   "correlation": {
@@ -414,7 +414,7 @@
         -0.094,
         -0.237,
         -0.064,
-        -0.338,
+        -0.339,
         -0.151,
         0.692,
         0.269
@@ -424,18 +424,18 @@
         1.0,
         0.019,
         -0.009,
-        -0.317,
+        -0.315,
         0.673,
-        0.332,
-        0.287,
+        0.333,
+        0.288,
         -0.296,
-        0.091
+        0.092
       ],
       [
         -0.028,
         0.019,
         1.0,
-        0.468,
+        0.467,
         0.033,
         0.042,
         0.012,
@@ -446,7 +446,7 @@
       [
         -0.094,
         -0.009,
-        0.468,
+        0.467,
         1.0,
         0.153,
         0.036,
@@ -457,14 +457,14 @@
       ],
       [
         -0.237,
-        -0.317,
+        -0.315,
         0.033,
         0.153,
         1.0,
-        -0.492,
-        0.019,
+        -0.491,
+        0.02,
         0.365,
-        -0.2,
+        -0.201,
         0.027
       ],
       [
@@ -472,7 +472,7 @@
         0.673,
         0.042,
         0.036,
-        -0.492,
+        -0.491,
         1.0,
         0.194,
         -0.064,
@@ -480,20 +480,20 @@
         0.152
       ],
       [
-        -0.338,
-        0.332,
+        -0.339,
+        0.333,
         0.012,
         0.121,
-        0.019,
+        0.02,
         0.194,
         1.0,
         0.139,
-        -0.313,
+        -0.314,
         0.041
       ],
       [
         -0.151,
-        0.287,
+        0.288,
         0.021,
         0.041,
         0.365,
@@ -508,16 +508,16 @@
         -0.296,
         -0.033,
         -0.075,
-        -0.2,
+        -0.201,
         -0.147,
-        -0.313,
+        -0.314,
         -0.152,
         1.0,
         0.57
       ],
       [
         0.269,
-        0.091,
+        0.092,
         -0.002,
         0.022,
         0.027,
@@ -531,7 +531,7 @@
   },
   "aqi_category_counts": {
     "Moderate": 1387,
-    "Unhealthy for Sensitive Groups": 691,
+    "Unhealthy for Sensitive Groups": 692,
     "Unhealthy": 104
   }
 }

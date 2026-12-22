@@ -13,9 +13,9 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
+import ui
 from karachi_forecast.analytics.eda import compute_eda_summary
 from karachi_forecast.config import get_settings
-from karachi_forecast.domain.epa_aqi import EPA_CATEGORIES, aqi_category
 from karachi_forecast.store.hopsworks_store import create_store
 
 st.set_page_config(
@@ -23,41 +23,6 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="collapsed",
 )
-
-st.markdown(
-    """
-    <style>
-    .block-container { padding-top: 1.5rem; padding-bottom: 2rem; max-width: 1320px; }
-    .section-card {
-        background: #FFFFFF;
-        border: 1px solid #E4E7EC;
-        border-radius: 8px;
-        padding: 1rem 1.25rem;
-        margin-bottom: 1rem;
-    }
-    .report-box {
-        background: #FFFFFF;
-        border-left: 4px solid #1B4965;
-        border-top: 1px solid #E4E7EC;
-        border-right: 1px solid #E4E7EC;
-        border-bottom: 1px solid #E4E7EC;
-        border-radius: 6px;
-        padding: 1.15rem 1.35rem;
-        line-height: 1.6;
-    }
-    .badge {
-        display: inline-block;
-        padding: 0.2rem 0.55rem;
-        border-radius: 4px;
-        font-size: 0.78rem;
-        font-weight: 600;
-        color: #FFFFFF;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
-
 
 def _deg_to_compass(deg: float) -> str:
     dirs = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
@@ -76,183 +41,6 @@ def _load_json(path: Path) -> dict:
         return {}
     with path.open("r", encoding="utf-8") as fh:
         return json.load(fh)
-
-
-def _render_forecast_tab(forecast_df: pd.DataFrame, state: dict) -> None:
-    if forecast_df.empty:
-        st.info("No forecasts recorded yet. Run the feature, training, and agent scripts to populate the Forecast Ledger.")
-        return
-
-    fc = forecast_df.copy()
-    fc["target_ts_pkt"] = pd.to_datetime(fc["target_timestamp_utc"], utc=True).dt.tz_convert("Asia/Karachi")
-    fc = fc.sort_values("target_ts_pkt")
-
-    col_left, col_right = st.columns([2.2, 1.0], gap="large")
-
-    with col_left:
-        st.subheader("24-Hour Metric Trajectories (Asia/Karachi)")
-
-        # 1) US-EPA AQI Chart with category bands
-        aqi_df = fc[fc["metric"] == "aqi"]
-        if not aqi_df.empty:
-            fig_aqi = go.Figure()
-            for low, high, label, color in EPA_CATEGORIES:
-                fig_aqi.add_hrect(y0=low, y1=high, fillcolor=color, opacity=0.08, line_width=0)
-            fig_aqi.add_trace(
-                go.Scatter(
-                    x=aqi_df["target_ts_pkt"],
-                    y=aqi_df["predicted_value"],
-                    mode="lines+markers",
-                    name="Forecast AQI",
-                    line=dict(color="#1B4965", width=2.5),
-                    marker=dict(size=6),
-                )
-            )
-            ymax = max(180.0, float(aqi_df["predicted_value"].max()) * 1.15)
-            fig_aqi.update_layout(
-                title="US-EPA Air Quality Index (0-500 Scale)",
-                yaxis_title="AQI (US EPA)",
-                yaxis=dict(range=[0, min(500.0, ymax)]),
-                height=300,
-                margin=dict(l=40, r=20, t=40, b=30),
-                template="plotly_white",
-            )
-            st.plotly_chart(fig_aqi, width="stretch")
-
-        # 2) Temperature & Humidity
-        temp_df = fc[fc["metric"] == "temperature_c"]
-        hum_df = fc[fc["metric"] == "humidity_pct"]
-        fig_th = make_subplots(specs=[[{"secondary_y": True}]])
-        if not temp_df.empty:
-            fig_th.add_trace(
-                go.Scatter(
-                    x=temp_df["target_ts_pkt"],
-                    y=temp_df["predicted_value"],
-                    name="Temperature (C)",
-                    line=dict(color="#C0392B", width=2.2),
-                ),
-                secondary_y=False,
-            )
-        if not hum_df.empty:
-            fig_th.add_trace(
-                go.Scatter(
-                    x=hum_df["target_ts_pkt"],
-                    y=hum_df["predicted_value"],
-                    name="Humidity (%)",
-                    line=dict(color="#2980B9", width=2.0, dash="dot"),
-                ),
-                secondary_y=True,
-            )
-        fig_th.update_layout(
-            title="Temperature (C) & Relative Humidity (%)",
-            height=290,
-            margin=dict(l=40, r=40, t=40, b=30),
-            template="plotly_white",
-            legend=dict(orientation="h", y=1.12),
-        )
-        fig_th.update_yaxes(title_text="Temp (C)", secondary_y=False)
-        fig_th.update_yaxes(title_text="Humidity (%)", range=[0, 100], secondary_y=True)
-        st.plotly_chart(fig_th, width="stretch")
-
-        # 3) Precipitation & UV Index
-        precip_df = fc[fc["metric"] == "precipitation_mm"]
-        prob_df = fc[fc["metric"] == "rain_probability_pct"]
-        uv_df = fc[fc["metric"] == "uv_index"]
-        c_p, c_u = st.columns(2)
-        with c_p:
-            fig_p = make_subplots(specs=[[{"secondary_y": True}]])
-            if not precip_df.empty:
-                fig_p.add_trace(
-                    go.Bar(x=precip_df["target_ts_pkt"], y=precip_df["predicted_value"], name="Precip (mm)", marker_color="#3498DB"),
-                    secondary_y=False,
-                )
-            if not prob_df.empty:
-                fig_p.add_trace(
-                    go.Scatter(x=prob_df["target_ts_pkt"], y=prob_df["predicted_value"], name="Rain Prob (%)", line=dict(color="#1B4965", width=2)),
-                    secondary_y=True,
-                )
-            fig_p.update_layout(
-                title="Precipitation (mm) & Rain Probability (%)",
-                height=260,
-                margin=dict(l=35, r=35, t=40, b=30),
-                template="plotly_white",
-                legend=dict(orientation="h", y=1.15),
-            )
-            fig_p.update_yaxes(title_text="mm/h", secondary_y=False)
-            fig_p.update_yaxes(title_text="%", range=[0, 100], secondary_y=True)
-            st.plotly_chart(fig_p, width="stretch")
-        with c_u:
-            fig_uv = go.Figure()
-            if not uv_df.empty:
-                fig_uv.add_trace(
-                    go.Scatter(
-                        x=uv_df["target_ts_pkt"],
-                        y=uv_df["predicted_value"],
-                        fill="tozeroy",
-                        name="UV Index",
-                        line=dict(color="#D97706", width=2),
-                    )
-                )
-            fig_uv.update_layout(
-                title="Solar UV Index",
-                yaxis_title="UV Index",
-                yaxis=dict(range=[0, 14]),
-                height=260,
-                margin=dict(l=35, r=20, t=40, b=30),
-                template="plotly_white",
-            )
-            st.plotly_chart(fig_uv, width="stretch")
-
-        # 4) Wind speed & direction
-        ws_df = fc[fc["metric"] == "wind_speed_kmh"]
-        wd_df = fc[fc["metric"] == "wind_direction_deg"]
-        fig_w = make_subplots(specs=[[{"secondary_y": True}]])
-        if not ws_df.empty:
-            fig_w.add_trace(
-                go.Scatter(x=ws_df["target_ts_pkt"], y=ws_df["predicted_value"], name="Wind Speed (km/h)", line=dict(color="#0F766E", width=2.2)),
-                secondary_y=False,
-            )
-        if not wd_df.empty:
-            fig_w.add_trace(
-                go.Scatter(
-                    x=wd_df["target_ts_pkt"],
-                    y=wd_df["predicted_value"],
-                    mode="markers",
-                    name="Direction (deg)",
-                    marker=dict(color="#64748B", size=7),
-                ),
-                secondary_y=True,
-            )
-        fig_w.update_layout(
-            title="Wind Speed (km/h) & Bearing (deg)",
-            height=260,
-            margin=dict(l=40, r=40, t=40, b=30),
-            template="plotly_white",
-            legend=dict(orientation="h", y=1.12),
-        )
-        fig_w.update_yaxes(title_text="km/h", secondary_y=False)
-        fig_w.update_yaxes(title_text="Degrees", range=[0, 360], secondary_y=True)
-        st.plotly_chart(fig_w, width="stretch")
-
-    with col_right:
-        st.subheader("Daily Weather Report")
-        report_text = state.get("weather_report", "").strip()
-        if report_text:
-            paragraphs = [p.strip() for p in report_text.split("\n\n") if p.strip()]
-            headline = paragraphs[0] if paragraphs else "Karachi Weather Briefing"
-            body = "<br><br>".join(paragraphs[1:]) if len(paragraphs) > 1 else ""
-            st.markdown(
-                f"<div class='report-box'><strong>{headline}</strong><br><br>{body}</div>",
-                unsafe_allow_html=True,
-            )
-        else:
-            st.info("Weather report has not been generated yet.")
-
-        st.subheader("24h Summary Table")
-        summary = state.get("forecast_summary", {})
-        if summary:
-            sum_df = pd.DataFrame.from_dict(summary, orient="index").reset_index().rename(columns={"index": "Metric"})
-            st.dataframe(sum_df, hide_index=True, width="stretch")
 
 
 def _render_agents_tab(store, state: dict) -> None:
@@ -449,63 +237,70 @@ def _render_drift_models_tab(store) -> None:
     st.dataframe(drift_df.sort_values("timestamp_utc", ascending=False).head(50), hide_index=True, width="stretch")
 
 
-def main() -> None:
+@st.cache_data(ttl=300)
+def _load_snapshot():
+    _, store = _get_store()
+    return store.load_agent_state(), store.load_forecast_ledger(), store.load_features()
+
+
+@st.fragment(run_every="5m")
+def _dashboard() -> None:
     settings, store = _get_store()
-    state = store.load_agent_state()
-    ledger_df = store.load_forecast_ledger()
+    state, ledger, features = _load_snapshot()
 
-    latest_run_id = state.get("run_id")
-    if not ledger_df.empty and latest_run_id:
-        latest_fc = ledger_df[ledger_df["run_id"] == latest_run_id].copy()
-    elif not ledger_df.empty:
-        last_ts = ledger_df["issued_at_utc"].max()
-        latest_fc = ledger_df[ledger_df["issued_at_utc"] == last_ts].copy()
-    else:
-        latest_fc = pd.DataFrame()
+    history, now = pd.DataFrame(), {}
+    if not features.empty:
+        features = features.assign(time=pd.to_datetime(features["timestamp_utc"], utc=True))
+        past = features[features["time"] <= pd.Timestamp.now(tz="UTC")].sort_values("time")
+        if not past.empty:
+            history = past.tail(24).assign(time=lambda d: d["time"].dt.tz_convert("Asia/Karachi"))
+            now = history.iloc[-1].to_dict()
+            now = {k: v for k, v in now.items() if pd.notna(v)}
 
-    st.title("Karachi 24-Hour Weather & Air Quality Forecast")
-    backend_label = "Hopsworks Feature Store" if settings.use_hopsworks else "Local Parquet Store"
-    issued_pkt = state.get("issued_at_pkt", "Pending first agent run")
-    st.caption(f"Karachi, Pakistan (24.8607 N, 67.0011 E) · US-EPA AQI (0-500) · Updated: {issued_pkt} · Store: {backend_label}")
+    run = pd.DataFrame()
+    if not ledger.empty and state.get("run_id"):
+        run = ledger[ledger["run_id"] == state["run_id"]]
+    if run.empty:
+        run = pd.DataFrame(state.get("forecast_rows", []))
+    wide = pd.DataFrame()
+    if not run.empty:
+        run = run.assign(time=pd.to_datetime(run["target_timestamp_utc"], utc=True).dt.tz_convert("Asia/Karachi"))
+        wide = run.pivot_table(index="time", columns="metric", values="predicted_value", aggfunc="last")
 
-    summary = state.get("forecast_summary", {})
-    if summary:
-        k1, k2, k3, k4, k5, k6 = st.columns(6)
-        aqi_max = summary.get("aqi", {}).get("max", 0.0)
-        aqi_label, _ = aqi_category(aqi_max)
-        k1.metric("Peak AQI (US EPA)", f"{aqi_max:.0f}", aqi_label)
-        t_min = summary.get("temperature_c", {}).get("min", 0.0)
-        t_max = summary.get("temperature_c", {}).get("max", 0.0)
-        k2.metric("Temp Range", f"{t_min:.1f} - {t_max:.1f} C")
-        rain_max = summary.get("precipitation_mm", {}).get("max", 0.0)
-        prob_max = summary.get("rain_probability_pct", {}).get("max", 0.0)
-        k3.metric("Precip / Prob", f"{rain_max:.1f} mm", f"{prob_max:.0f}% peak")
-        hum_mean = summary.get("humidity_pct", {}).get("mean", 0.0)
-        k4.metric("Humidity (Mean)", f"{hum_mean:.0f}%")
-        uv_max = summary.get("uv_index", {}).get("max", 0.0)
-        k5.metric("Peak UV Index", f"{uv_max:.1f}")
-        ws_mean = summary.get("wind_speed_kmh", {}).get("mean", 0.0)
-        wd_mean = summary.get("wind_direction_deg", {}).get("mean", 0.0)
-        k6.metric("Wind", f"{ws_mean:.1f} km/h", f"{_deg_to_compass(wd_mean)} ({wd_mean:.0f} deg)")
+    brand, place, mode, bell = st.columns([4, 3, 1.3, 1], vertical_alignment="center")
+    dark = mode.toggle("Dark")
+    t = ui.theme(dark)
+    ui.backdrop(now)
+    brand.markdown("### Karachi Air & Weather")
+    updated = "Waiting for first run"
+    if state.get("issued_at_utc"):
+        minutes = int((pd.Timestamp.now(tz="UTC") - pd.Timestamp(state["issued_at_utc"])).total_seconds() // 60)
+        updated = "Updated just now" if minutes < 5 else f"Updated {minutes} min ago"
+        if minutes > 90:
+            updated = f"⚠️ Data delayed: {updated.lower()}"
+    place.markdown(f"📍 Karachi, Pakistan  \n{updated}")
+    findings = state.get("hazard_findings", [])
+    alerts = state.get("alerts_payload", {})
+    with bell.popover(f"🔔 {len(findings)}"):
+        for item in findings:
+            st.write(item.get("summary", ""))
+        if not findings:
+            st.write("No active hazards.")
+    if findings and alerts.get("general_public"):
+        st.warning(alerts["general_public"], icon="⚠️")
 
-    tab1, tab2, tab3, tab4 = st.tabs(
-        [
-            "24h Forecast & Report",
-            "Agent Activity & Alerts",
-            "EDA & Explainability (SHAP/LIME)",
-            "Drift & Model Registry",
-        ]
-    )
-
-    with tab1:
-        _render_forecast_tab(latest_fc, state)
-    with tab2:
+    tabs = ["Overview", "Report", "Alerts and agents", "Explainability", "Model health"]
+    page = st.segmented_control("Section", tabs, default=tabs[0], label_visibility="collapsed", key="page") or tabs[0]
+    if page == tabs[0]:
+        ui.overview(now, history, wide, t)
+    elif page == tabs[1]:
+        ui.report(state)
+    elif page == tabs[2]:
         _render_agents_tab(store, state)
-    with tab3:
+    elif page == tabs[3]:
         _render_eda_explain_tab(store, settings)
-    with tab4:
+    else:
         _render_drift_models_tab(store)
 
 
-if __name__ == "__main__":
-    main()
+_dashboard()

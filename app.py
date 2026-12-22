@@ -308,8 +308,7 @@ def _render_agents_tab(store, state: dict) -> None:
 
 
 def _render_eda_explain_tab(store, settings) -> None:
-    eda_path = settings.artifacts_dir / "eda" / "eda_summary.json"
-    eda = _load_json(eda_path)
+    eda = store.load_analytics_artifact("eda")
     if not eda:
         feature_df = store.load_features()
         if not feature_df.empty:
@@ -366,8 +365,7 @@ def _render_eda_explain_tab(store, settings) -> None:
 
     st.divider()
     st.subheader("Model Explainability (SHAP & LIME)")
-    expl_path = settings.artifacts_dir / "explainability" / "explanations.json"
-    expl_data = _load_json(expl_path)
+    expl_data = store.load_analytics_artifact("explainability")
     if not expl_data:
         st.info("No SHAP/LIME artifacts found yet. Run training (`scripts/run_training.py`) to compute explanations.")
         return

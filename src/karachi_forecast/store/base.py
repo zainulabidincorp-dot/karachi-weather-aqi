@@ -49,6 +49,12 @@ class FeatureStoreBackend(ABC):
     def load_agent_state(self) -> dict[str, Any]: ...
 
     @abstractmethod
+    def save_analytics_artifact(self, name: str, payload: dict[str, Any]) -> None: ...
+
+    @abstractmethod
+    def load_analytics_artifact(self, name: str) -> dict[str, Any]: ...
+
+    @abstractmethod
     def register_model(
         self,
         target: str,

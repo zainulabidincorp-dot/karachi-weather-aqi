@@ -142,6 +142,24 @@ class LocalStore(FeatureStoreBackend):
         with self._state_path.open("r", encoding="utf-8") as fh:
             return json.load(fh)
 
+    def save_analytics_artifact(self, name: str, payload: dict[str, Any]) -> None:
+        out_dir = self.artifacts_dir / name
+        out_dir.mkdir(parents=True, exist_ok=True)
+        with (out_dir / f"{name}.json").open("w", encoding="utf-8") as fh:
+            json.dump(payload, fh, indent=2)
+
+    def load_analytics_artifact(self, name: str) -> dict[str, Any]:
+        # Support both <name>/<name>.json and legacy filenames (eda_summary.json, explanations.json)
+        candidates = [
+            self.artifacts_dir / name / f"{name}.json",
+            self.artifacts_dir / "eda" / "eda_summary.json" if name == "eda" else self.artifacts_dir / "explainability" / "explanations.json",
+        ]
+        for path in candidates:
+            if path.exists():
+                with path.open("r", encoding="utf-8") as fh:
+                    return json.load(fh)
+        return {}
+
     def _load_registry(self) -> dict[str, Any]:
         if not self._registry_path.exists():
             return {"champions": {}, "history": []}

@@ -248,14 +248,20 @@ def _dashboard() -> None:
     settings, store = _get_store()
     state, ledger, features = _load_snapshot()
 
-    history, now = pd.DataFrame(), {}
+    hour = pd.Timestamp.now(tz="Asia/Karachi").floor("h")
+    live = ui.live_conditions()
+    now, trend, source = {}, pd.DataFrame(), "unavailable"
+    if not live.empty:
+        now = live[live.index <= hour].iloc[-1].dropna().to_dict()
+        trend = live[live.index >= hour].head(24)
+        source = "Open-Meteo"
+    # A fresh pipeline row takes priority over the public feed
     if not features.empty:
-        features = features.assign(time=pd.to_datetime(features["timestamp_utc"], utc=True))
-        past = features[features["time"] <= pd.Timestamp.now(tz="UTC")].sort_values("time")
-        if not past.empty:
-            history = past.tail(24).assign(time=lambda d: d["time"].dt.tz_convert("Asia/Karachi"))
-            now = history.iloc[-1].to_dict()
-            now = {k: v for k, v in now.items() if pd.notna(v)}
+        stamps = pd.to_datetime(features["timestamp_utc"], utc=True)
+        recent = features[(stamps <= pd.Timestamp.now(tz="UTC")) & (stamps >= hour - pd.Timedelta(hours=3))]
+        if not recent.empty:
+            now.update(recent.sort_values("timestamp_utc").iloc[-1].dropna().to_dict())
+            source = "Hopsworks pipeline"
 
     run = pd.DataFrame()
     if not ledger.empty and state.get("run_id"):
@@ -267,11 +273,17 @@ def _dashboard() -> None:
         run = run.assign(time=pd.to_datetime(run["target_timestamp_utc"], utc=True).dt.tz_convert("Asia/Karachi"))
         wide = run.pivot_table(index="time", columns="metric", values="predicted_value", aggfunc="last")
 
-    brand, place, mode, bell = st.columns([4, 3, 1.3, 1], vertical_alignment="center")
-    dark = mode.toggle("Dark")
-    t = ui.theme(dark)
+    if not wide.empty and (wide.index >= hour).any():
+        wide = wide[wide.index >= hour]
+
+    tabs = ["Overview", "Report", "Alerts", "Explainability", "Model health"]
+    with st.container(key="card_nav"):
+        brand, nav, place, bell, user, mode = st.columns([1.5, 4.6, 2.1, .8, .6, 1], vertical_alignment="center")
+    t = ui.theme(mode.toggle("Dark"))
     ui.backdrop(now)
-    brand.markdown("### Karachi Air & Weather")
+    brand.markdown('<div class="brand">≋ AirCast</div>', unsafe_allow_html=True)
+    page = nav.segmented_control("Section", tabs, default=tabs[0], label_visibility="collapsed", key="page") or tabs[0]
+    user.markdown(":material/account_circle:")
     updated = "Waiting for first run"
     if state.get("issued_at_utc"):
         minutes = int((pd.Timestamp.now(tz="UTC") - pd.Timestamp(state["issued_at_utc"])).total_seconds() // 60)
@@ -289,10 +301,10 @@ def _dashboard() -> None:
     if findings and alerts.get("general_public"):
         st.warning(alerts["general_public"], icon="⚠️")
 
-    tabs = ["Overview", "Report", "Alerts and agents", "Explainability", "Model health"]
-    page = st.segmented_control("Section", tabs, default=tabs[0], label_visibility="collapsed", key="page") or tabs[0]
     if page == tabs[0]:
-        ui.overview(now, history, wide, t)
+        ui.hero()
+        ui.overview(now, trend, wide, t)
+        st.caption(f"Current conditions: {source}. Forecasts: your models.")
     elif page == tabs[1]:
         ui.report(state)
     elif page == tabs[2]:

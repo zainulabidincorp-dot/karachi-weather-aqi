@@ -65,6 +65,7 @@ class HopsworksStore(FeatureStoreBackend):
                 primary_key=primary_key,
                 event_time=event_time,
                 online_enabled=False,
+                time_travel_format="HUDI",
                 description=f"Karachi forecasting store table: {name}",
             )
             fg.insert(df, write_options={"wait_for_job": False})

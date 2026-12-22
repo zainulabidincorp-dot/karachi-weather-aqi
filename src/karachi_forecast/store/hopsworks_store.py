@@ -253,6 +253,13 @@ class HopsworksStore(FeatureStoreBackend):
         return version
 
     def get_champion_metadata(self, target: str) -> dict[str, Any] | None:
+        try:
+            _, _, mr = self._connect()
+            models = mr.get_models(name=f"karachi_{target}_champion")
+            if not models:
+                return None
+        except Exception:
+            pass
         local_meta = self.mirror.get_champion_metadata(target)
         if local_meta is not None:
             return local_meta
@@ -285,7 +292,10 @@ class HopsworksStore(FeatureStoreBackend):
         except FileNotFoundError:
             _, _, mr = self._connect()
             reg_name = f"karachi_{target}_champion"
-            model_meta = mr.get_model(name=reg_name)
+            models = mr.get_models(name=reg_name)
+            if not models:
+                raise FileNotFoundError(f"No model named '{reg_name}' found in Hopsworks Model Registry.")
+            model_meta = max(models, key=lambda m: getattr(m, "version", 0))
             dl_dir = Path(model_meta.download())
             model_file = dl_dir / "model.joblib"
             if not model_file.exists():

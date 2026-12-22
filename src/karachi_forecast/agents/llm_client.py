@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 class GroqAgentClient:
     """Thin Groq LLM client with latency tracking, structured call logging, and deterministic fallback."""
 
-    def __init__(self, api_key: str, model: str = "llama-3.3-70b-versatile", timeout_s: float = 20.0) -> None:
+    def __init__(self, api_key: str, model: str = "openai/gpt-oss-120b", timeout_s: float = 20.0) -> None:
         self.api_key = api_key.strip()
         self.model = model
         self.timeout_s = timeout_s

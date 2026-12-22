@@ -24,7 +24,7 @@ jobs:
       HOPSWORKS_PROJECT: ${{ secrets.HOPSWORKS_PROJECT }}
       HOPSWORKS_HOST: ${{ secrets.HOPSWORKS_HOST }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-      GROQ_MODEL: llama-3.3-70b-versatile
+      GROQ_MODEL: openai/gpt-oss-120b
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GITHUB_REPOSITORY: ${{ github.repository }}
     steps:
@@ -41,3 +41,9 @@ jobs:
         run: python scripts/run_feature_pipeline.py
       - name: Run LangGraph forecast, alert, report, and drift agents
         run: python scripts/run_agents.py
+      - name: Sync dashboard snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/forecast_ledger.parquet data/agent_call_log.parquet data/agent_failure_log.parquet data/drift_log.parquet artifacts/agent_shared_state.json artifacts/eda/eda_summary.json artifacts/explainability/explanations.json artifacts/models/registry.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update Karachi forecast snapshot [skip ci]" && git push)

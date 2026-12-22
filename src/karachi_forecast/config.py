@@ -26,7 +26,7 @@ class Settings:
     hopsworks_host: str = os.getenv("HOPSWORKS_HOST", "c.app.hopsworks.ai")
 
     groq_api_key: str = os.getenv("GROQ_API_KEY", "")
-    groq_model: str = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+    groq_model: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
     storage_backend: str = os.getenv("STORAGE_BACKEND", "auto")
     local_data_dir: Path = PROJECT_ROOT / os.getenv("LOCAL_DATA_DIR", "data")

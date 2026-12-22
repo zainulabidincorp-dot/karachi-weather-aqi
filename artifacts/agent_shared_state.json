@@ -1,11 +1,11 @@
 {
-  "run_id": "run-4d8a1327bc",
-  "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
-  "issued_at_pkt": "2026-12-23 03:35 PKT",
+  "run_id": "run-4948b44b87",
+  "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
+  "issued_at_pkt": "2026-12-23 03:51 PKT",
   "forecast_rows": [
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "aqi",
@@ -15,8 +15,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "aqi",
@@ -26,8 +26,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "aqi",
@@ -37,8 +37,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "aqi",
@@ -48,8 +48,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "aqi",
@@ -59,8 +59,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "aqi",
@@ -70,8 +70,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "aqi",
@@ -81,8 +81,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "aqi",
@@ -92,8 +92,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "aqi",
@@ -103,8 +103,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "aqi",
@@ -114,8 +114,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "aqi",
@@ -125,8 +125,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "aqi",
@@ -136,8 +136,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "aqi",
@@ -147,8 +147,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "aqi",
@@ -158,8 +158,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "aqi",
@@ -169,8 +169,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "aqi",
@@ -180,8 +180,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "aqi",
@@ -191,8 +191,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "aqi",
@@ -202,8 +202,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "aqi",
@@ -213,8 +213,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "aqi",
@@ -224,8 +224,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "aqi",
@@ -235,8 +235,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "aqi",
@@ -246,8 +246,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "aqi",
@@ -257,19 +257,19 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "aqi",
       "model_name": "ridge",
       "model_version": "v28",
-      "predicted_value": 107.453,
+      "predicted_value": 107.087,
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "temperature_c",
@@ -279,8 +279,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "temperature_c",
@@ -290,8 +290,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "temperature_c",
@@ -301,8 +301,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "temperature_c",
@@ -312,8 +312,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "temperature_c",
@@ -323,8 +323,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "temperature_c",
@@ -334,8 +334,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "temperature_c",
@@ -345,8 +345,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "temperature_c",
@@ -356,8 +356,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "temperature_c",
@@ -367,8 +367,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "temperature_c",
@@ -378,8 +378,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "temperature_c",
@@ -389,8 +389,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "temperature_c",
@@ -400,8 +400,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "temperature_c",
@@ -411,8 +411,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "temperature_c",
@@ -422,8 +422,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "temperature_c",
@@ -433,8 +433,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "temperature_c",
@@ -444,8 +444,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "temperature_c",
@@ -455,8 +455,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "temperature_c",
@@ -466,8 +466,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "temperature_c",
@@ -477,8 +477,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "temperature_c",
@@ -488,8 +488,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "temperature_c",
@@ -499,8 +499,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "temperature_c",
@@ -510,8 +510,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "temperature_c",
@@ -521,19 +521,19 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "temperature_c",
       "model_name": "sarimax",
       "model_version": "v27",
-      "predicted_value": 14.433,
+      "predicted_value": 13.865,
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "precipitation_mm",
@@ -543,8 +543,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "precipitation_mm",
@@ -554,8 +554,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "precipitation_mm",
@@ -565,8 +565,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "precipitation_mm",
@@ -576,8 +576,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "precipitation_mm",
@@ -587,8 +587,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "precipitation_mm",
@@ -598,8 +598,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "precipitation_mm",
@@ -609,8 +609,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "precipitation_mm",
@@ -620,8 +620,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "precipitation_mm",
@@ -631,8 +631,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "precipitation_mm",
@@ -642,8 +642,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "precipitation_mm",
@@ -653,8 +653,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "precipitation_mm",
@@ -664,8 +664,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "precipitation_mm",
@@ -675,8 +675,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "precipitation_mm",
@@ -686,8 +686,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "precipitation_mm",
@@ -697,8 +697,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "precipitation_mm",
@@ -708,8 +708,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "precipitation_mm",
@@ -719,8 +719,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "precipitation_mm",
@@ -730,8 +730,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "precipitation_mm",
@@ -741,8 +741,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "precipitation_mm",
@@ -752,8 +752,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "precipitation_mm",
@@ -763,8 +763,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "precipitation_mm",
@@ -774,8 +774,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "precipitation_mm",
@@ -785,8 +785,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "precipitation_mm",
@@ -796,8 +796,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "rain_probability_pct",
@@ -807,8 +807,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "rain_probability_pct",
@@ -818,8 +818,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "rain_probability_pct",
@@ -829,8 +829,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "rain_probability_pct",
@@ -840,8 +840,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "rain_probability_pct",
@@ -851,8 +851,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "rain_probability_pct",
@@ -862,8 +862,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "rain_probability_pct",
@@ -873,8 +873,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "rain_probability_pct",
@@ -884,8 +884,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "rain_probability_pct",
@@ -895,8 +895,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "rain_probability_pct",
@@ -906,8 +906,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "rain_probability_pct",
@@ -917,8 +917,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "rain_probability_pct",
@@ -928,8 +928,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "rain_probability_pct",
@@ -939,8 +939,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "rain_probability_pct",
@@ -950,8 +950,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "rain_probability_pct",
@@ -961,8 +961,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "rain_probability_pct",
@@ -972,8 +972,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "rain_probability_pct",
@@ -983,8 +983,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "rain_probability_pct",
@@ -994,8 +994,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "rain_probability_pct",
@@ -1005,8 +1005,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "rain_probability_pct",
@@ -1016,8 +1016,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "rain_probability_pct",
@@ -1027,8 +1027,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "rain_probability_pct",
@@ -1038,8 +1038,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "rain_probability_pct",
@@ -1049,19 +1049,19 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "rain_probability_pct",
       "model_name": "ridge",
       "model_version": "v28",
-      "predicted_value": 0.889,
+      "predicted_value": 0.842,
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "humidity_pct",
@@ -1071,8 +1071,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "humidity_pct",
@@ -1082,8 +1082,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "humidity_pct",
@@ -1093,8 +1093,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "humidity_pct",
@@ -1104,8 +1104,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "humidity_pct",
@@ -1115,8 +1115,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "humidity_pct",
@@ -1126,8 +1126,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "humidity_pct",
@@ -1137,8 +1137,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "humidity_pct",
@@ -1148,8 +1148,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "humidity_pct",
@@ -1159,8 +1159,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "humidity_pct",
@@ -1170,8 +1170,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "humidity_pct",
@@ -1181,8 +1181,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "humidity_pct",
@@ -1192,8 +1192,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "humidity_pct",
@@ -1203,8 +1203,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "humidity_pct",
@@ -1214,8 +1214,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "humidity_pct",
@@ -1225,8 +1225,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "humidity_pct",
@@ -1236,8 +1236,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "humidity_pct",
@@ -1247,8 +1247,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "humidity_pct",
@@ -1258,8 +1258,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "humidity_pct",
@@ -1269,8 +1269,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "humidity_pct",
@@ -1280,8 +1280,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "humidity_pct",
@@ -1291,8 +1291,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "humidity_pct",
@@ -1302,8 +1302,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "humidity_pct",
@@ -1313,19 +1313,19 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "humidity_pct",
       "model_name": "sarimax",
       "model_version": "v27",
-      "predicted_value": 59.873,
+      "predicted_value": 60.101,
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "uv_index",
@@ -1335,8 +1335,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "uv_index",
@@ -1346,8 +1346,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "uv_index",
@@ -1357,8 +1357,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "uv_index",
@@ -1368,8 +1368,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "uv_index",
@@ -1379,8 +1379,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "uv_index",
@@ -1390,8 +1390,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "uv_index",
@@ -1401,8 +1401,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "uv_index",
@@ -1412,8 +1412,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "uv_index",
@@ -1423,8 +1423,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "uv_index",
@@ -1434,8 +1434,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "uv_index",
@@ -1445,8 +1445,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "uv_index",
@@ -1456,8 +1456,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "uv_index",
@@ -1467,8 +1467,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "uv_index",
@@ -1478,8 +1478,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "uv_index",
@@ -1489,8 +1489,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "uv_index",
@@ -1500,8 +1500,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "uv_index",
@@ -1511,8 +1511,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "uv_index",
@@ -1522,8 +1522,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "uv_index",
@@ -1533,8 +1533,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "uv_index",
@@ -1544,8 +1544,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "uv_index",
@@ -1555,8 +1555,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "uv_index",
@@ -1566,8 +1566,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "uv_index",
@@ -1577,19 +1577,19 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "uv_index",
       "model_name": "sarimax",
       "model_version": "v27",
-      "predicted_value": 0.022,
+      "predicted_value": 0.021,
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "wind_speed_kmh",
@@ -1599,8 +1599,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "wind_speed_kmh",
@@ -1610,8 +1610,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "wind_speed_kmh",
@@ -1621,8 +1621,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "wind_speed_kmh",
@@ -1632,8 +1632,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "wind_speed_kmh",
@@ -1643,8 +1643,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "wind_speed_kmh",
@@ -1654,8 +1654,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "wind_speed_kmh",
@@ -1665,8 +1665,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "wind_speed_kmh",
@@ -1676,8 +1676,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "wind_speed_kmh",
@@ -1687,8 +1687,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "wind_speed_kmh",
@@ -1698,8 +1698,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "wind_speed_kmh",
@@ -1709,8 +1709,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "wind_speed_kmh",
@@ -1720,8 +1720,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "wind_speed_kmh",
@@ -1731,8 +1731,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "wind_speed_kmh",
@@ -1742,8 +1742,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "wind_speed_kmh",
@@ -1753,8 +1753,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "wind_speed_kmh",
@@ -1764,8 +1764,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "wind_speed_kmh",
@@ -1775,8 +1775,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "wind_speed_kmh",
@@ -1786,8 +1786,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "wind_speed_kmh",
@@ -1797,8 +1797,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "wind_speed_kmh",
@@ -1808,8 +1808,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "wind_speed_kmh",
@@ -1819,8 +1819,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "wind_speed_kmh",
@@ -1830,8 +1830,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "wind_speed_kmh",
@@ -1841,19 +1841,19 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "wind_speed_kmh",
       "model_name": "random_forest",
       "model_version": "v24",
-      "predicted_value": 6.742,
+      "predicted_value": 6.762,
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-22T23:00:00+00:00",
       "horizon_h": 1,
       "metric": "wind_direction_deg",
@@ -1863,8 +1863,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T00:00:00+00:00",
       "horizon_h": 2,
       "metric": "wind_direction_deg",
@@ -1874,8 +1874,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T01:00:00+00:00",
       "horizon_h": 3,
       "metric": "wind_direction_deg",
@@ -1885,8 +1885,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T02:00:00+00:00",
       "horizon_h": 4,
       "metric": "wind_direction_deg",
@@ -1896,8 +1896,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T03:00:00+00:00",
       "horizon_h": 5,
       "metric": "wind_direction_deg",
@@ -1907,8 +1907,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T04:00:00+00:00",
       "horizon_h": 6,
       "metric": "wind_direction_deg",
@@ -1918,8 +1918,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T05:00:00+00:00",
       "horizon_h": 7,
       "metric": "wind_direction_deg",
@@ -1929,8 +1929,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T06:00:00+00:00",
       "horizon_h": 8,
       "metric": "wind_direction_deg",
@@ -1940,8 +1940,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T07:00:00+00:00",
       "horizon_h": 9,
       "metric": "wind_direction_deg",
@@ -1951,8 +1951,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T08:00:00+00:00",
       "horizon_h": 10,
       "metric": "wind_direction_deg",
@@ -1962,8 +1962,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T09:00:00+00:00",
       "horizon_h": 11,
       "metric": "wind_direction_deg",
@@ -1973,8 +1973,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T10:00:00+00:00",
       "horizon_h": 12,
       "metric": "wind_direction_deg",
@@ -1984,8 +1984,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T11:00:00+00:00",
       "horizon_h": 13,
       "metric": "wind_direction_deg",
@@ -1995,8 +1995,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T12:00:00+00:00",
       "horizon_h": 14,
       "metric": "wind_direction_deg",
@@ -2006,8 +2006,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T13:00:00+00:00",
       "horizon_h": 15,
       "metric": "wind_direction_deg",
@@ -2017,8 +2017,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T14:00:00+00:00",
       "horizon_h": 16,
       "metric": "wind_direction_deg",
@@ -2028,8 +2028,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T15:00:00+00:00",
       "horizon_h": 17,
       "metric": "wind_direction_deg",
@@ -2039,8 +2039,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T16:00:00+00:00",
       "horizon_h": 18,
       "metric": "wind_direction_deg",
@@ -2050,8 +2050,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T17:00:00+00:00",
       "horizon_h": 19,
       "metric": "wind_direction_deg",
@@ -2061,8 +2061,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T18:00:00+00:00",
       "horizon_h": 20,
       "metric": "wind_direction_deg",
@@ -2072,8 +2072,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T19:00:00+00:00",
       "horizon_h": 21,
       "metric": "wind_direction_deg",
@@ -2083,8 +2083,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T20:00:00+00:00",
       "horizon_h": 22,
       "metric": "wind_direction_deg",
@@ -2094,8 +2094,8 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T21:00:00+00:00",
       "horizon_h": 23,
       "metric": "wind_direction_deg",
@@ -2105,14 +2105,14 @@
       "actual_value": null
     },
     {
-      "run_id": "run-4d8a1327bc",
-      "issued_at_utc": "2026-12-22T22:35:13.578193+00:00",
+      "run_id": "run-4948b44b87",
+      "issued_at_utc": "2026-12-22T22:51:08.685460+00:00",
       "target_timestamp_utc": "2026-12-23T22:00:00+00:00",
       "horizon_h": 24,
       "metric": "wind_direction_deg",
       "model_name": "sarimax",
       "model_version": "v22",
-      "predicted_value": 10.8,
+      "predicted_value": 11.27,
       "actual_value": null
     }
   ],
@@ -2120,12 +2120,12 @@
     "aqi": {
       "min": 99.91,
       "max": 122.2,
-      "mean": 108.6
+      "mean": 108.59
     },
     "humidity_pct": {
       "min": 25.09,
-      "max": 59.87,
-      "mean": 40.94
+      "max": 60.1,
+      "mean": 40.95
     },
     "precipitation_mm": {
       "min": 0.0,
@@ -2135,12 +2135,12 @@
     "rain_probability_pct": {
       "min": 0.0,
       "max": 4.65,
-      "mean": 1.01
+      "mean": 1.0
     },
     "temperature_c": {
-      "min": 14.43,
+      "min": 13.87,
       "max": 25.65,
-      "mean": 19.82
+      "mean": 19.79
     },
     "uv_index": {
       "min": 0.0,
@@ -2150,7 +2150,7 @@
     "wind_direction_deg": {
       "min": 0.17,
       "max": 357.0,
-      "mean": 177.88
+      "mean": 177.9
     },
     "wind_speed_kmh": {
       "min": 5.84,
@@ -2168,10 +2168,10 @@
     }
   ],
   "alerts_payload": {
-    "overall_level": "Unhealthy for Sensitive Groups (AQI 122) \u2013 occasional health effects for sensitive individuals.",
-    "general_public": "Air quality is moderate to unhealthy for sensitive groups; most people can continue normal activities but should avoid prolonged outdoor exertion.",
-    "sensitive_groups": "Limit outdoor time, keep windows closed, and use air filtration if possible.",
-    "outdoor_workers": "Reduce physical workload, take frequent breaks in shaded or indoor areas, and wear appropriate respiratory protection."
+    "overall_level": "Unhealthy for Sensitive Groups (AQI max 122.2, mean 108.6)",
+    "general_public": "Air quality will be moderate to unhealthy for sensitive groups; healthy adults can continue normal activities.",
+    "sensitive_groups": "AQI may reach 122.2; limit prolonged outdoor exertion, keep indoor spaces sealed, and consider using air\u2011purifying measures.",
+    "outdoor_workers": "Monitor AQI closely; reduce heavy physical work during peak values and wear appropriate respiratory protection if exposure is unavoidable."
   },
   "new_alert_triggered": false,
   "previous_alert_signature": "aqi:advisory",
@@ -2179,8 +2179,8 @@
   "last_report_date_pkt": "2026-12-23",
   "drift_events": [
     {
-      "event_id": "dd-aqi-3328e39a",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-aqi-29b99b21",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "aqi",
       "drift_type": "data_drift",
       "score": 1.5659,
@@ -2189,8 +2189,8 @@
       "action_taken": "request_retrain_and_alert"
     },
     {
-      "event_id": "dd-temperature_c-1948f356",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-temperature_c-075f41f7",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "temperature_c",
       "drift_type": "data_drift",
       "score": 0.3935,
@@ -2199,8 +2199,8 @@
       "action_taken": "request_retrain_and_alert"
     },
     {
-      "event_id": "dd-humidity_pct-21a6402a",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-humidity_pct-f456bda1",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "humidity_pct",
       "drift_type": "data_drift",
       "score": 0.7996,
@@ -2209,8 +2209,8 @@
       "action_taken": "request_retrain_and_alert"
     },
     {
-      "event_id": "dd-precipitation_mm-2743a1b1",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-precipitation_mm-d6801bc5",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "precipitation_mm",
       "drift_type": "data_drift",
       "score": 0.0,
@@ -2219,8 +2219,8 @@
       "action_taken": "none"
     },
     {
-      "event_id": "dd-rain_probability_pct-4839ccf3",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-rain_probability_pct-80d970c9",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "rain_probability_pct",
       "drift_type": "data_drift",
       "score": 0.0644,
@@ -2229,8 +2229,8 @@
       "action_taken": "none"
     },
     {
-      "event_id": "dd-uv_index-642b7788",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-uv_index-2571c6b8",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "uv_index",
       "drift_type": "data_drift",
       "score": 0.0046,
@@ -2239,8 +2239,8 @@
       "action_taken": "none"
     },
     {
-      "event_id": "dd-wind_speed_kmh-3eeb99d1",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-wind_speed_kmh-77b9bd0d",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "wind_speed_kmh",
       "drift_type": "data_drift",
       "score": 0.2959,
@@ -2249,8 +2249,8 @@
       "action_taken": "request_retrain_and_alert"
     },
     {
-      "event_id": "dd-pm2_5-c15bb6d7",
-      "timestamp_utc": "2026-12-22T22:36:18.748928+00:00",
+      "event_id": "dd-pm2_5-62e6dc54",
+      "timestamp_utc": "2026-12-22T22:52:06.380132+00:00",
       "metric": "pm2_5",
       "drift_type": "data_drift",
       "score": 0.5757,
@@ -2266,14 +2266,14 @@
   },
   "agent_calls": [
     {
-      "call_id": "alert_agent-a59f19f6e460",
-      "timestamp_utc": "2026-12-22T22:36:17.165812+00:00",
+      "call_id": "alert_agent-8624d8eb6515",
+      "timestamp_utc": "2026-12-22T22:52:01.004085+00:00",
       "agent_name": "alert_agent",
       "provider": "groq",
       "model_id": "openai/gpt-oss-120b",
-      "prompt": "[SYSTEM]\nYou are a meteorological & public health hazard officer for Karachi, Pakistan. Respond ONLY with valid JSON containing keys: overall_level, general_public, sensitive_groups, outdoor_workers. Use US-EPA AQI (0-500) and exact forecast numbers. Keep each field concise (1-2 sentences).\n\n[USER]\nKarachi 24h forecast summary:\n{\n  \"aqi\": {\n    \"min\": 99.91,\n    \"max\": 122.2,\n    \"mean\": 108.6\n  },\n  \"humidity_pct\": {\n    \"min\": 25.09,\n    \"max\": 59.87,\n    \"mean\": 40.94\n  },\n  \"precipitation_mm\": {\n    \"min\": 0.0,\n    \"max\": 0.0,\n    \"mean\": 0.0\n  },\n  \"rain_probability_pct\": {\n    \"min\": 0.0,\n    \"max\": 4.65,\n    \"mean\": 1.01\n  },\n  \"temperature_c\": {\n    \"min\": 14.43,\n    \"max\": 25.65,\n    \"mean\": 19.82\n  },\n  \"uv_index\": {\n    \"min\": 0.0,\n    \"max\": 4.74,\n    \"mean\": 1.15\n  },\n  \"wind_direction_deg\": {\n    \"min\": 0.17,\n    \"max\": 357.0,\n    \"mean\": 177.88\n  },\n  \"wind_speed_kmh\": {\n    \"min\": 5.84,\n    \"max\": 7.96,\n    \"mean\": 7.21\n  }\n}\n\nFixed rule hazard triggers:\n- aqi [advisory]: AQI unhealthy for sensitive groups (122)",
-      "response": "{\n  \"overall_level\": \"Unhealthy for Sensitive Groups (AQI 122) \u2013 occasional health effects for sensitive individuals.\",\n  \"general_public\": \"Air quality is moderate to unhealthy for sensitive groups; most people can continue normal activities but should avoid prolonged outdoor exertion.\",\n  \"sensitive_groups\": \"Limit outdoor time, keep windows closed, and use air filtration if possible.\",\n  \"outdoor_workers\": \"Reduce physical workload, take frequent breaks in shaded or indoor areas, and wear appropriate respiratory protection.\"\n}",
-      "latency_ms": 864.43,
+      "prompt": "[SYSTEM]\nYou are a meteorological & public health hazard officer for Karachi, Pakistan. Respond ONLY with valid JSON containing keys: overall_level, general_public, sensitive_groups, outdoor_workers. Use US-EPA AQI (0-500) and exact forecast numbers. Keep each field concise (1-2 sentences).\n\n[USER]\nKarachi 24h forecast summary:\n{\n  \"aqi\": {\n    \"min\": 99.91,\n    \"max\": 122.2,\n    \"mean\": 108.59\n  },\n  \"humidity_pct\": {\n    \"min\": 25.09,\n    \"max\": 60.1,\n    \"mean\": 40.95\n  },\n  \"precipitation_mm\": {\n    \"min\": 0.0,\n    \"max\": 0.0,\n    \"mean\": 0.0\n  },\n  \"rain_probability_pct\": {\n    \"min\": 0.0,\n    \"max\": 4.65,\n    \"mean\": 1.0\n  },\n  \"temperature_c\": {\n    \"min\": 13.87,\n    \"max\": 25.65,\n    \"mean\": 19.79\n  },\n  \"uv_index\": {\n    \"min\": 0.0,\n    \"max\": 4.74,\n    \"mean\": 1.15\n  },\n  \"wind_direction_deg\": {\n    \"min\": 0.17,\n    \"max\": 357.0,\n    \"mean\": 177.9\n  },\n  \"wind_speed_kmh\": {\n    \"min\": 5.84,\n    \"max\": 7.96,\n    \"mean\": 7.21\n  }\n}\n\nFixed rule hazard triggers:\n- aqi [advisory]: AQI unhealthy for sensitive groups (122)",
+      "response": "{\n  \"overall_level\": \"Unhealthy for Sensitive Groups (AQI max 122.2, mean 108.6)\",\n  \"general_public\": \"Air quality will be moderate to unhealthy for sensitive groups; healthy adults can continue normal activities.\",\n  \"sensitive_groups\": \"AQI may reach 122.2; limit prolonged outdoor exertion, keep indoor spaces sealed, and consider using air\u2011purifying measures.\",\n  \"outdoor_workers\": \"Monitor AQI closely; reduce heavy physical work during peak values and wear appropriate respiratory protection if exposure is unavoidable.\"\n}",
+      "latency_ms": 903.32,
       "status": "success",
       "error_message": ""
     }

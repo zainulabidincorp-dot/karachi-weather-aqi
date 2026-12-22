@@ -10,30 +10,44 @@ load_dotenv()
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
+def _env_or_secret(key: str, default: str = "") -> str:
+    val = os.getenv(key)
+    if val is not None and val != "":
+        return val
+    try:
+        import streamlit as st
+
+        if key in st.secrets:
+            return str(st.secrets[key])
+    except Exception:
+        pass
+    return default
+
+
 @dataclass(frozen=True)
 class Settings:
-    city_name: str = os.getenv("CITY_NAME", "Karachi")
-    country_code: str = os.getenv("COUNTRY_CODE", "PK")
-    city_lat: float = float(os.getenv("CITY_LAT", "24.8607"))
-    city_lon: float = float(os.getenv("CITY_LON", "67.0011"))
-    timezone: str = os.getenv("TIMEZONE", "Asia/Karachi")
+    city_name: str = _env_or_secret("CITY_NAME", "Karachi")
+    country_code: str = _env_or_secret("COUNTRY_CODE", "PK")
+    city_lat: float = float(_env_or_secret("CITY_LAT", "24.8607"))
+    city_lon: float = float(_env_or_secret("CITY_LON", "67.0011"))
+    timezone: str = _env_or_secret("TIMEZONE", "Asia/Karachi")
 
-    openweather_api_key: str = os.getenv("OPENWEATHER_API_KEY", "")
-    aqicn_api_token: str = os.getenv("AQICN_API_TOKEN", "")
+    openweather_api_key: str = _env_or_secret("OPENWEATHER_API_KEY", "")
+    aqicn_api_token: str = _env_or_secret("AQICN_API_TOKEN", "")
 
-    hopsworks_api_key: str = os.getenv("HOPSWORKS_API_KEY", "")
-    hopsworks_project: str = os.getenv("HOPSWORKS_PROJECT", "karachi_air_weather")
-    hopsworks_host: str = os.getenv("HOPSWORKS_HOST", "c.app.hopsworks.ai")
+    hopsworks_api_key: str = _env_or_secret("HOPSWORKS_API_KEY", "")
+    hopsworks_project: str = _env_or_secret("HOPSWORKS_PROJECT", "Karachi_agent_weather")
+    hopsworks_host: str = _env_or_secret("HOPSWORKS_HOST", "eu-west.cloud.hopsworks.ai")
 
-    groq_api_key: str = os.getenv("GROQ_API_KEY", "")
-    groq_model: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+    groq_api_key: str = _env_or_secret("GROQ_API_KEY", "")
+    groq_model: str = _env_or_secret("GROQ_MODEL", "openai/gpt-oss-120b")
 
-    storage_backend: str = os.getenv("STORAGE_BACKEND", "auto")
-    local_data_dir: Path = PROJECT_ROOT / os.getenv("LOCAL_DATA_DIR", "data")
-    artifacts_dir: Path = PROJECT_ROOT / os.getenv("ARTIFACTS_DIR", "artifacts")
+    storage_backend: str = _env_or_secret("STORAGE_BACKEND", "auto")
+    local_data_dir: Path = PROJECT_ROOT / _env_or_secret("LOCAL_DATA_DIR", "data")
+    artifacts_dir: Path = PROJECT_ROOT / _env_or_secret("ARTIFACTS_DIR", "artifacts")
 
-    github_token: str = os.getenv("GITHUB_TOKEN", "")
-    github_repository: str = os.getenv("GITHUB_REPOSITORY", "")
+    github_token: str = _env_or_secret("GITHUB_TOKEN", "")
+    github_repository: str = _env_or_secret("GITHUB_REPOSITORY", "")
 
     @property
     def use_hopsworks(self) -> bool:

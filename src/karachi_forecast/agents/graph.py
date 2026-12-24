@@ -21,6 +21,7 @@ from karachi_forecast.config import Settings, get_settings
 from karachi_forecast.data.features import get_model_feature_columns, split_training_and_inference
 from karachi_forecast.domain.hazards import evaluate_metric_hazards
 from karachi_forecast.domain.schemas import PRIMARY_TARGETS, TARGET_BOUNDS, ForecastRecord
+from karachi_forecast.modeling.fallback import FALLBACK_NAME, safe_predict
 from karachi_forecast.store.base import FeatureStoreBackend
 
 logger = logging.getLogger(__name__)
@@ -92,10 +93,9 @@ def build_agent_graph(store: FeatureStoreBackend, settings: Settings | None = No
         target_timestamps = pd.to_datetime(inference_df["timestamp_utc"], utc=True) + pd.Timedelta(hours=24)
 
         scalar_targets = [t for t in PRIMARY_TARGETS if t != "wind_direction_deg"]
+        ledger = store.load_forecast_ledger()
         for metric in scalar_targets:
-            model, meta = store.load_champion_model(metric)
-            cols = meta.get("feature_columns", feature_cols)
-            preds = model.predict(inference_df[cols])
+            preds, model_name, model_version = safe_predict(store, metric, inference_df, feature_cols, ledger)
             lo, hi = TARGET_BOUNDS.get(metric, (-1e9, 1e9))
             preds = np.clip(preds, lo, hi)
             for idx, pred_val in enumerate(preds):
@@ -106,17 +106,20 @@ def build_agent_graph(store: FeatureStoreBackend, settings: Settings | None = No
                         target_timestamp_utc=target_timestamps.iloc[idx].isoformat(),
                         horizon_h=idx + 1,
                         metric=metric,
-                        model_name=meta["model_name"],
-                        model_version=meta["version"],
+                        model_name=model_name,
+                        model_version=model_version,
                         predicted_value=round(float(pred_val), 3),
                     ).to_dict()
                 )
 
         # Circular wind direction reconstruction from sin & cos champions
-        sin_model, sin_meta = store.load_champion_model("wind_dir_sin")
-        cos_model, cos_meta = store.load_champion_model("wind_dir_cos")
-        sin_preds = sin_model.predict(inference_df[sin_meta.get("feature_columns", feature_cols)])
-        cos_preds = cos_model.predict(inference_df[cos_meta.get("feature_columns", feature_cols)])
+        sin_preds, sin_name, sin_version = safe_predict(store, "wind_dir_sin", inference_df, feature_cols, ledger)
+        cos_preds, cos_name, cos_version = safe_predict(store, "wind_dir_cos", inference_df, feature_cols, ledger)
+        # The two components only make sense as a pair
+        if FALLBACK_NAME in (sin_name, cos_name):
+            sin_preds = inference_df["wind_dir_sin"].to_numpy(dtype=float)
+            cos_preds = inference_df["wind_dir_cos"].to_numpy(dtype=float)
+            sin_name, sin_version = FALLBACK_NAME, "fallback"
         deg_preds = (np.rad2deg(np.arctan2(sin_preds, cos_preds)) + 360.0) % 360.0
         for idx, deg_val in enumerate(deg_preds):
             records.append(
@@ -126,8 +129,8 @@ def build_agent_graph(store: FeatureStoreBackend, settings: Settings | None = No
                     target_timestamp_utc=target_timestamps.iloc[idx].isoformat(),
                     horizon_h=idx + 1,
                     metric="wind_direction_deg",
-                    model_name=sin_meta["model_name"],
-                    model_version=sin_meta["version"],
+                    model_name=sin_name,
+                    model_version=sin_version,
                     predicted_value=round(float(deg_val), 2),
                 ).to_dict()
             )

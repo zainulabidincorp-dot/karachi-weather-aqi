@@ -84,6 +84,13 @@ def run_training_pipeline(
     X_train = train_split[feature_cols]
     X_val = val_split[feature_cols]
 
+    # Stored with every model as YYYYMMDD so the registry records its date ranges
+    periods = {
+        f"{name}_{edge}": float(pd.to_datetime(part["timestamp_utc"], utc=True).agg(func).strftime("%Y%m%d"))
+        for name, part in (("train", train_split), ("val", val_split))
+        for edge, func in (("start", "min"), ("end", "max"))
+    }
+
     summary_rows: list[dict[str, Any]] = []
     with tempfile.TemporaryDirectory() as tmpdir:
         tmp_path = Path(tmpdir)
@@ -103,13 +110,20 @@ def run_training_pipeline(
             )
 
             baseline_rmse = candidates["persistence_24h"][2]["rmse"]
-            trainable_models = {k: v for k, v in candidates.items() if k != "persistence_24h"}
+            trainable_models = {k: v for k, v in candidates.items() if k not in ("persistence_24h", "sarimax")}
             best_name = min(trainable_models, key=lambda k: trainable_models[k][2]["rmse"])
             best_model, _, best_metrics = trainable_models[best_name]
 
             current_champ = store.get_champion_metadata(target)
+            if current_champ and current_champ.get("model_name") == "sarimax":
+                current_champ = None
+            if current_champ and "val_start" not in current_champ.get("metrics", {}):
+                current_champ = None
             current_rmse = float(current_champ["metrics"]["rmse"]) if current_champ else float("inf")
             promote = best_metrics["rmse"] < current_rmse
+
+            if promote:
+                best_model.fit(train_ready_df[feature_cols], train_ready_df[f"target_{target}"])
 
             for model_name, (estimator, _, metrics) in candidates.items():
                 artifact_file = tmp_path / f"{target}_{model_name}.joblib"
@@ -117,6 +131,7 @@ def run_training_pipeline(
                 is_champ = bool(promote and model_name == best_name)
                 enriched = {
                     **metrics,
+                    **periods,
                     "baseline_rmse": baseline_rmse,
                     "beats_baseline": float(metrics["rmse"] < baseline_rmse),
                 }
@@ -168,17 +183,26 @@ def run_training_pipeline(
             dir_evals[model_name] = circular_wind_metrics(true_deg, deg_pred)
 
         dir_baseline_rmse = dir_evals["persistence_24h"]["rmse"]
-        trainable_dir = {k: v for k, v in dir_evals.items() if k != "persistence_24h"}
+        trainable_dir = {k: v for k, v in dir_evals.items() if k not in ("persistence_24h", "sarimax")}
         best_dir_name = min(trainable_dir, key=lambda k: trainable_dir[k]["rmse"])
 
         champ_sin = store.get_champion_metadata("wind_dir_sin")
+        if champ_sin and champ_sin.get("model_name") == "sarimax":
+            champ_sin = None
+        if champ_sin and "val_start" not in champ_sin.get("metrics", {}):
+            champ_sin = None
         current_dir_rmse = float(champ_sin["metrics"]["rmse"]) if champ_sin else float("inf")
         promote_dir = dir_evals[best_dir_name]["rmse"] < current_dir_rmse
+
+        if promote_dir:
+            for part, comp in (("sin", sin_candidates), ("cos", cos_candidates)):
+                comp[best_dir_name][0].fit(train_ready_df[feature_cols], train_ready_df[f"target_wind_dir_{part}"])
 
         for model_name, metrics in dir_evals.items():
             is_champ = bool(promote_dir and model_name == best_dir_name)
             enriched = {
                 **metrics,
+                **periods,
                 "baseline_rmse": dir_baseline_rmse,
                 "beats_baseline": float(metrics["rmse"] < dir_baseline_rmse),
             }

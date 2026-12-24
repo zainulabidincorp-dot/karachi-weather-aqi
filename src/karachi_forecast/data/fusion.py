@@ -109,46 +109,25 @@ def fuse_hourly_sources(
         if col not in merged.columns:
             merged[col] = np.nan
 
-    # Canonical fused observations
+    # Only sources that also exist historically feed the canonical columns.
+    # AQICN and OpenWeather current weather stay as raw reference columns.
     merged["aqi"] = _weighted_blend(
-        merged,
-        [("aqicn_aqi", 0.55), ("owm_aqi_epa", 0.30), ("openmeteo_aqi_epa", 0.15)],
+        merged, [("owm_aqi_epa", 0.65), ("openmeteo_aqi_epa", 0.35)]
     ).clip(0.0, 500.0)
 
-    merged["temperature_c"] = _weighted_blend(
-        merged,
-        [("owm_temp_c", 0.55), ("openmeteo_temp_c", 0.35), ("aqicn_temp_c", 0.10)],
-    )
-    merged["humidity_pct"] = _weighted_blend(
-        merged,
-        [("owm_humidity_pct", 0.55), ("openmeteo_humidity_pct", 0.35), ("aqicn_humidity_pct", 0.10)],
-    ).clip(0.0, 100.0)
-    merged["precipitation_mm"] = _weighted_blend(
-        merged,
-        [("owm_precip_mm", 0.50), ("openmeteo_precip_mm", 0.50)],
-    ).clip(0.0, 300.0)
-    merged["rain_probability_pct"] = _weighted_blend(
-        merged,
-        [("owm_rain_prob_pct", 0.50), ("openmeteo_rain_prob_pct", 0.50)],
-    ).clip(0.0, 100.0)
-    merged["uv_index"] = pd.to_numeric(merged["openmeteo_uv_index"], errors="coerce").clip(0.0, 16.0)
-    merged["wind_speed_kmh"] = _weighted_blend(
-        merged,
-        [("owm_wind_speed_kmh", 0.55), ("openmeteo_wind_speed_kmh", 0.35), ("aqicn_wind_speed_kmh", 0.10)],
-    ).clip(0.0, 200.0)
-    merged["wind_direction_deg"] = _circular_wind_blend(
-        merged,
-        [("owm_wind_dir_deg", 0.55), ("openmeteo_wind_dir_deg", 0.45)],
-    )
-
-    merged["surface_pressure_hpa"] = _weighted_blend(
-        merged,
-        [("owm_pressure_hpa", 0.55), ("openmeteo_pressure_hpa", 0.35), ("aqicn_pressure_hpa", 0.10)],
-    )
-    merged["cloud_cover_pct"] = _weighted_blend(
-        merged,
-        [("owm_cloud_cover_pct", 0.50), ("openmeteo_cloud_cover_pct", 0.50)],
-    ).clip(0.0, 100.0)
+    for col, source, upper in (
+        ("temperature_c", "openmeteo_temp_c", None),
+        ("humidity_pct", "openmeteo_humidity_pct", 100.0),
+        ("precipitation_mm", "openmeteo_precip_mm", 300.0),
+        ("rain_probability_pct", "openmeteo_rain_prob_pct", 100.0),
+        ("uv_index", "openmeteo_uv_index", 16.0),
+        ("wind_speed_kmh", "openmeteo_wind_speed_kmh", 200.0),
+        ("wind_direction_deg", "openmeteo_wind_dir_deg", None),
+        ("surface_pressure_hpa", "openmeteo_pressure_hpa", None),
+        ("cloud_cover_pct", "openmeteo_cloud_cover_pct", 100.0),
+    ):
+        values = pd.to_numeric(merged[source], errors="coerce")
+        merged[col] = values if upper is None else values.clip(0.0, upper)
 
     merged["pm2_5"] = _weighted_blend(merged, [("owm_pm2_5", 0.60), ("openmeteo_pm2_5", 0.40)])
     merged["pm10"] = _weighted_blend(merged, [("owm_pm10", 0.60), ("openmeteo_pm10", 0.40)])

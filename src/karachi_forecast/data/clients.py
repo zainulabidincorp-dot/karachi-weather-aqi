@@ -292,7 +292,7 @@ class OpenMeteoClient:
             "wind_direction_10m",
             "surface_pressure",
             "cloud_cover",
-            "uv_index",
+            "shortwave_radiation",
         ]
         if include_forecast_prob:
             hourly_vars.append("precipitation_probability")
@@ -308,11 +308,6 @@ class OpenMeteoClient:
                 "hourly": ",".join(hourly_vars),
                 "timezone": "UTC",
             }
-            if weather_url == self.ARCHIVE_URL:
-                # Open-Meteo archive exposes shortwave_radiation; uv_index is approximated if missing
-                archive_vars = [v for v in hourly_vars if v != "uv_index"] + ["shortwave_radiation"]
-                w_params["hourly"] = ",".join(archive_vars)
-
             w_resp = self.session.get(weather_url, params=w_params, timeout=self.timeout)
             w_resp.raise_for_status()
             w_hourly = w_resp.json().get("hourly", {})
@@ -334,23 +329,17 @@ class OpenMeteoClient:
             w_df["openmeteo_pressure_hpa"] = _num_series(w_hourly, "surface_pressure", w_df.index)
             w_df["openmeteo_cloud_cover_pct"] = _num_series(w_hourly, "cloud_cover", w_df.index)
 
-            if "uv_index" in w_hourly:
-                w_df["openmeteo_uv_index"] = _num_series(w_hourly, "uv_index", w_df.index)
-            elif "shortwave_radiation" in w_hourly:
-                # Clear-sky irradiance to UV index approximation (~0.04 * W/m2 / 2.5 -> W/m2 * 0.0115)
+            # Archive has no UV index or rain probability, so derive both the same way for live rows
+            if "shortwave_radiation" in w_hourly:
                 rad = _num_series(w_hourly, "shortwave_radiation", w_df.index).fillna(0.0)
                 w_df["openmeteo_uv_index"] = (rad * 0.0115).clip(lower=0.0, upper=14.0).round(2)
             else:
                 w_df["openmeteo_uv_index"] = pd.NA
 
-            if "precipitation_probability" in w_hourly:
-                w_df["openmeteo_rain_prob_pct"] = _num_series(w_hourly, "precipitation_probability", w_df.index)
-            else:
-                # Derive calibrated hourly rain probability proxy from realized rainfall + cloud cover in archive
-                precip = w_df["openmeteo_precip_mm"].fillna(0.0)
-                cloud = w_df["openmeteo_cloud_cover_pct"].fillna(0.0)
-                prob = (precip > 0.05).astype(float) * 85.0 + (precip <= 0.05).astype(float) * (cloud * 0.25)
-                w_df["openmeteo_rain_prob_pct"] = prob.clip(0.0, 100.0).round(1)
+            precip = w_df["openmeteo_precip_mm"].fillna(0.0)
+            cloud = w_df["openmeteo_cloud_cover_pct"].fillna(0.0)
+            prob = (precip > 0.05).astype(float) * 85.0 + (precip <= 0.05).astype(float) * (cloud * 0.25)
+            w_df["openmeteo_rain_prob_pct"] = prob.clip(0.0, 100.0).round(1)
 
             # Air quality archive/forecast
             aq_df = pd.DataFrame()

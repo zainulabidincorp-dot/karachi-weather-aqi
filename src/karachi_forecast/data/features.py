@@ -109,7 +109,8 @@ def build_feature_matrix(
 def get_model_feature_columns(df: pd.DataFrame) -> list[str]:
     """Return numeric predictor columns excluding timestamps, target shifts, and raw source redundancy."""
     excluded_prefixes = ("target_", "owm_", "aqicn_", "openmeteo_")
-    excluded_exact = {"timestamp_utc"}
+    # source-availability columns differ between backfill and live rows
+    excluded_exact = {"timestamp_utc", "aqi_source_spread", "active_sources_count"}
     cols: list[str] = []
     for col in df.columns:
         if col in excluded_exact or col.startswith(excluded_prefixes):

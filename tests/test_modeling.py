@@ -66,7 +66,7 @@ def test_training_pipeline_and_champion_gating(tmp_path):
         target="aqi",
         model_name="synthetic_oracle",
         artifact_path=champ_aqi["artifact_path"],
-        metrics={"rmse": 0.0001, "mae": 0.0001, "r2": 0.9999, "baseline_rmse": 10.0},
+        metrics={"rmse": 0.0001, "mae": 0.0001, "r2": 0.9999, "baseline_rmse": 10.0, "val_start": 20260901.0},
         feature_columns=champ_aqi["feature_columns"],
         is_champion=True,
     )

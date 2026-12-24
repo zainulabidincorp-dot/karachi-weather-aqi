@@ -75,7 +75,6 @@ def run_historical_backfill(
     start_dt = end_dt - timedelta(days=days)
 
     meteo = OpenMeteoClient(cfg.city_lat, cfg.city_lon)
-    owm = OpenWeatherClient(cfg.openweather_api_key, cfg.city_lat, cfg.city_lon)
 
     start_str = start_dt.strftime("%Y-%m-%d")
     end_str = end_dt.strftime("%Y-%m-%d")
@@ -89,14 +88,9 @@ def run_historical_backfill(
     else:
         meteo_all = meteo_hist if not meteo_hist.empty else meteo_recent
 
-    owm_hist = owm.fetch_air_pollution_history(start_utc=start_dt, end_utc=end_dt)
-
-    if owm.configured and owm_hist.empty:
-        raise RuntimeError("OpenWeather pollution history is empty; live AQI would not match training data.")
-
-    fused = fuse_hourly_sources(owm_df=owm_hist, openmeteo_df=meteo_all)
+    fused = fuse_hourly_sources(openmeteo_df=meteo_all)
     if fused.empty:
-        raise RuntimeError("Historical backfill returned zero rows from Open-Meteo / OpenWeather.")
+        raise RuntimeError("Historical backfill returned zero rows from Open-Meteo.")
 
     imputed_df, imputation_summary = impute_weather_dataframe(fused)
     feature_df = build_feature_matrix(imputed_df, include_targets=True)

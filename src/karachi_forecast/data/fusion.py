@@ -109,11 +109,9 @@ def fuse_hourly_sources(
         if col not in merged.columns:
             merged[col] = np.nan
 
-    # Only sources that also exist historically feed the canonical columns.
-    # AQICN and OpenWeather current weather stay as raw reference columns.
-    merged["aqi"] = _weighted_blend(
-        merged, [("owm_aqi_epa", 0.65), ("openmeteo_aqi_epa", 0.35)]
-    ).clip(0.0, 500.0)
+    # Canonical columns come from Open-Meteo, which serves both live and historical hours.
+    # AQICN and OpenWeather stay as raw reference columns.
+    merged["aqi"] = pd.to_numeric(merged["openmeteo_aqi_epa"], errors="coerce").clip(0.0, 500.0)
 
     for col, source, upper in (
         ("temperature_c", "openmeteo_temp_c", None),
@@ -129,10 +127,8 @@ def fuse_hourly_sources(
         values = pd.to_numeric(merged[source], errors="coerce")
         merged[col] = values if upper is None else values.clip(0.0, upper)
 
-    merged["pm2_5"] = _weighted_blend(merged, [("owm_pm2_5", 0.60), ("openmeteo_pm2_5", 0.40)])
-    merged["pm10"] = _weighted_blend(merged, [("owm_pm10", 0.60), ("openmeteo_pm10", 0.40)])
-    merged["no2"] = _weighted_blend(merged, [("owm_no2", 0.60), ("openmeteo_no2", 0.40)])
-    merged["o3"] = _weighted_blend(merged, [("owm_o3", 0.60), ("openmeteo_o3", 0.40)])
+    for col in ("pm2_5", "pm10", "no2", "o3"):
+        merged[col] = pd.to_numeric(merged[f"openmeteo_{col}"], errors="coerce")
 
     aqi_sources = merged[["aqicn_aqi", "owm_aqi_epa", "openmeteo_aqi_epa"]].apply(pd.to_numeric, errors="coerce")
     merged["aqi_source_spread"] = (aqi_sources.max(axis=1) - aqi_sources.min(axis=1)).fillna(0.0)

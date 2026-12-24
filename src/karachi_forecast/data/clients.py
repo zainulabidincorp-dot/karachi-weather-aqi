@@ -139,20 +139,27 @@ class OpenWeatherClient:
         if not self.configured:
             return pd.DataFrame()
         try:
-            resp = self.session.get(
-                f"{self.BASE_URL}/air_pollution/history",
-                params={
-                    "lat": self.lat,
-                    "lon": self.lon,
-                    "start": int(start_utc.timestamp()),
-                    "end": int(end_utc.timestamp()),
-                    "appid": self.api_key,
-                },
-                timeout=self.timeout,
-            )
-            resp.raise_for_status()
+            items: list[dict[str, Any]] = []
+            # A full year in one request times out, so fetch a month at a time
+            chunk_start = start_utc
+            while chunk_start < end_utc:
+                chunk_end = min(chunk_start + timedelta(days=30), end_utc)
+                resp = self.session.get(
+                    f"{self.BASE_URL}/air_pollution/history",
+                    params={
+                        "lat": self.lat,
+                        "lon": self.lon,
+                        "start": int(chunk_start.timestamp()),
+                        "end": int(chunk_end.timestamp()),
+                        "appid": self.api_key,
+                    },
+                    timeout=60,
+                )
+                resp.raise_for_status()
+                items.extend(resp.json().get("list", []))
+                chunk_start = chunk_end
             rows: list[dict[str, Any]] = []
-            for item in resp.json().get("list", []):
+            for item in items:
                 comp = item.get("components", {})
                 rows.append(
                     {

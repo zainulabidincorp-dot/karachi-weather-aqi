@@ -18,6 +18,19 @@ from karachi_forecast.store.local_store import LocalStore
 logger = logging.getLogger(__name__)
 
 
+def _match_schema(df: pd.DataFrame, features: Any) -> pd.DataFrame:
+    """Cast columns to the types an existing feature group already uses."""
+    out = df.copy()
+    for feature in features or []:
+        if feature.name not in out.columns:
+            continue
+        if feature.type in ("bigint", "int"):
+            out[feature.name] = pd.to_numeric(out[feature.name], errors="coerce").round().astype("Int64")
+        elif feature.type in ("double", "float"):
+            out[feature.name] = pd.to_numeric(out[feature.name], errors="coerce").astype("float64")
+    return out
+
+
 class HopsworksStore(FeatureStoreBackend):
     """Hopsworks Feature Store + Model Registry adapter with local mirror fallback.
 
@@ -68,7 +81,7 @@ class HopsworksStore(FeatureStoreBackend):
                 time_travel_format="HUDI",
                 description=f"Karachi forecasting store table: {name}",
             )
-            fg.insert(df, write_options={"wait_for_job": False})
+            fg.insert(_match_schema(df, fg.features), write_options={"wait_for_job": False})
         except Exception as exc:
             logger.warning("Hopsworks feature group insert '%s' failed (mirror kept): %s", name, exc)
 

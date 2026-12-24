@@ -91,6 +91,8 @@ def run_training_pipeline(
         for edge, func in (("start", "min"), ("end", "max"))
     }
 
+    periods["data_rev"] = 2.0
+
     summary_rows: list[dict[str, Any]] = []
     with tempfile.TemporaryDirectory() as tmpdir:
         tmp_path = Path(tmpdir)
@@ -117,7 +119,7 @@ def run_training_pipeline(
             current_champ = store.get_champion_metadata(target)
             if current_champ and current_champ.get("model_name") == "sarimax":
                 current_champ = None
-            if current_champ and "val_start" not in current_champ.get("metrics", {}):
+            if current_champ and "data_rev" not in current_champ.get("metrics", {}):
                 current_champ = None
             current_rmse = float(current_champ["metrics"]["rmse"]) if current_champ else float("inf")
             promote = best_metrics["rmse"] < current_rmse
@@ -189,7 +191,7 @@ def run_training_pipeline(
         champ_sin = store.get_champion_metadata("wind_dir_sin")
         if champ_sin and champ_sin.get("model_name") == "sarimax":
             champ_sin = None
-        if champ_sin and "val_start" not in champ_sin.get("metrics", {}):
+        if champ_sin and "data_rev" not in champ_sin.get("metrics", {}):
             champ_sin = None
         current_dir_rmse = float(champ_sin["metrics"]["rmse"]) if champ_sin else float("inf")
         promote_dir = dir_evals[best_dir_name]["rmse"] < current_dir_rmse

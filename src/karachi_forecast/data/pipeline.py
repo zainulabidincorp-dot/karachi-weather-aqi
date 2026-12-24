@@ -91,6 +91,9 @@ def run_historical_backfill(
 
     owm_hist = owm.fetch_air_pollution_history(start_utc=start_dt, end_utc=end_dt)
 
+    if owm.configured and owm_hist.empty:
+        raise RuntimeError("OpenWeather pollution history is empty; live AQI would not match training data.")
+
     fused = fuse_hourly_sources(owm_df=owm_hist, openmeteo_df=meteo_all)
     if fused.empty:
         raise RuntimeError("Historical backfill returned zero rows from Open-Meteo / OpenWeather.")

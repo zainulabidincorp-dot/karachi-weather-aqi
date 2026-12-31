@@ -3,129 +3,129 @@
     "target": "aqi",
     "model_name": "ridge",
     "model_version": "v168",
-    "predicted_value": 117.471,
+    "predicted_value": 127.786,
     "shap_top_features": [
       {
         "feature": "pm2_5_roll_mean_24h",
-        "mean_abs_shap": 11.26394,
-        "local_shap": 7.52418,
-        "feature_value": 29.9208
+        "mean_abs_shap": 10.05689,
+        "local_shap": 4.33766,
+        "feature_value": 30.5417
       },
       {
         "feature": "aqi_roll_mean_24h",
-        "mean_abs_shap": 7.42284,
-        "local_shap": -11.51457,
-        "feature_value": 74.5
+        "mean_abs_shap": 6.75678,
+        "local_shap": -7.27317,
+        "feature_value": 83.2917
       },
       {
         "feature": "temperature_c_lag_24h",
-        "mean_abs_shap": 6.31922,
-        "local_shap": 5.87371,
-        "feature_value": 21.8
-      },
-      {
-        "feature": "pm2_5_lag_24h",
-        "mean_abs_shap": 5.18079,
-        "local_shap": 8.26389,
-        "feature_value": 13.6
+        "mean_abs_shap": 6.24518,
+        "local_shap": -5.37233,
+        "feature_value": 15.5
       },
       {
         "feature": "hour_cos",
-        "mean_abs_shap": 5.02127,
-        "local_shap": -5.84804,
-        "feature_value": -0.7071
+        "mean_abs_shap": 5.56416,
+        "local_shap": 8.07163,
+        "feature_value": 0.9659
+      },
+      {
+        "feature": "pm2_5_lag_24h",
+        "mean_abs_shap": 5.16732,
+        "local_shap": 2.1412,
+        "feature_value": 30.5
       },
       {
         "feature": "rain_probability_pct_roll_mean_24h",
-        "mean_abs_shap": 5.00323,
-        "local_shap": 21.50533,
-        "feature_value": 18.8708
+        "mean_abs_shap": 4.92877,
+        "local_shap": 19.59609,
+        "feature_value": 17.5917
       },
       {
         "feature": "temperature_c_roll_mean_24h",
-        "mean_abs_shap": 4.97569,
-        "local_shap": -2.65294,
-        "feature_value": 17.375
-      },
-      {
-        "feature": "pm2_5",
-        "mean_abs_shap": 4.79877,
-        "local_shap": -3.98204,
-        "feature_value": 21.7
-      },
-      {
-        "feature": "pm10",
-        "mean_abs_shap": 4.77186,
-        "local_shap": 5.08465,
-        "feature_value": 22.6
+        "mean_abs_shap": 4.89072,
+        "local_shap": -0.20142,
+        "feature_value": 18.3375
       },
       {
         "feature": "aqi_roll_mean_6h",
-        "mean_abs_shap": 4.58789,
-        "local_shap": -3.85699,
-        "feature_value": 86.8333
+        "mean_abs_shap": 4.16179,
+        "local_shap": -2.44683,
+        "feature_value": 89.8333
+      },
+      {
+        "feature": "pm2_5",
+        "mean_abs_shap": 4.13237,
+        "local_shap": 0.35779,
+        "feature_value": 31.5
       },
       {
         "feature": "temperature_c",
-        "mean_abs_shap": 4.32098,
-        "local_shap": -7.25551,
-        "feature_value": 24.7
+        "mean_abs_shap": 4.08085,
+        "local_shap": 1.17786,
+        "feature_value": 17.4
       },
       {
-        "feature": "pm2_5_lag_1h",
-        "mean_abs_shap": 4.27511,
-        "local_shap": -3.28763,
-        "feature_value": 22.6
+        "feature": "pm10",
+        "mean_abs_shap": 4.07633,
+        "local_shap": 2.0793,
+        "feature_value": 32.1
+      },
+      {
+        "feature": "pm25_pm10_ratio",
+        "mean_abs_shap": 3.86498,
+        "local_shap": -4.64131,
+        "feature_value": 0.9813
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "pm2_5_roll_mean_24h <= 30.89",
-        "weight": 22.5363
+        "rule": "wind_dir_cos_lag_1h <= 0.59",
+        "weight": 12.76674
       },
       {
-        "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 21.86186
-      },
-      {
-        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": -14.87742
-      },
-      {
-        "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": -14.46572
+        "rule": "aqi_roll_mean_24h <= 91.09",
+        "weight": -12.29684
       },
       {
         "rule": "rain_probability_pct_roll_mean_24h > 4.14",
-        "weight": 12.84144
+        "weight": 11.64984
       },
       {
-        "rule": "pm10 <= 27.97",
-        "weight": 12.70122
-      },
-      {
-        "rule": "o3 > 89.75",
-        "weight": 11.24205
-      },
-      {
-        "rule": "heat_index_c > 21.88",
-        "weight": 9.96669
-      },
-      {
-        "rule": "aqi_roll_mean_6h <= 92.04",
-        "weight": -9.69904
-      },
-      {
-        "rule": "3.45 < temperature_c_roll_std_24h <= 3.63",
-        "weight": -9.34545
-      },
-      {
-        "rule": "precipitation_mm_lag_6h <= 0.00",
-        "weight": 4.93152
+        "rule": "precipitation_mm_roc_6h <= 0.00",
+        "weight": 10.44649
       },
       {
         "rule": "precipitation_mm_roc_1h <= 0.00",
-        "weight": -2.40393
+        "weight": -9.52146
+      },
+      {
+        "rule": "pm25_pm10_ratio > 0.96",
+        "weight": -9.36491
+      },
+      {
+        "rule": "precipitation_mm <= 0.00",
+        "weight": 8.22693
+      },
+      {
+        "rule": "precipitation_mm_lag_12h <= 0.00",
+        "weight": -6.57681
+      },
+      {
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": 5.03215
+      },
+      {
+        "rule": "precipitation_mm_roc_3h <= 0.00",
+        "weight": -3.98923
+      },
+      {
+        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
+        "weight": -2.8299
+      },
+      {
+        "rule": "precipitation_mm_lag_3h <= 0.00",
+        "weight": 1.94529
       }
     ]
   },
@@ -133,129 +133,129 @@
     "target": "temperature_c",
     "model_name": "random_forest",
     "model_version": "v114",
-    "predicted_value": 24.159,
+    "predicted_value": 16.411,
     "shap_top_features": [
       {
         "feature": "temperature_c",
-        "mean_abs_shap": 3.34702,
-        "local_shap": 6.09152,
-        "feature_value": 24.7
+        "mean_abs_shap": 3.36151,
+        "local_shap": -0.96725,
+        "feature_value": 17.4
       },
       {
         "feature": "aqi_lag_24h",
-        "mean_abs_shap": 0.11619,
-        "local_shap": 0.17452,
-        "feature_value": 60.0
+        "mean_abs_shap": 0.17674,
+        "local_shap": 0.0,
+        "feature_value": 68.0
       },
       {
         "feature": "humidity_pct_roll_mean_24h",
-        "mean_abs_shap": 0.05806,
-        "local_shap": 0.0,
-        "feature_value": 26.1667
+        "mean_abs_shap": 0.04742,
+        "local_shap": -0.07493,
+        "feature_value": 24.4167
       },
       {
-        "feature": "pm25_pm10_ratio",
-        "mean_abs_shap": 0.02784,
+        "feature": "humidity_pct_lag_1h",
+        "mean_abs_shap": 0.03105,
         "local_shap": 0.0,
-        "feature_value": 0.9602
+        "feature_value": 25.0
       },
       {
-        "feature": "humidity_pct_roc_1h",
-        "mean_abs_shap": 0.02568,
+        "feature": "wind_dir_sin_lag_24h",
+        "mean_abs_shap": 0.0231,
         "local_shap": 0.0,
-        "feature_value": -1.0
+        "feature_value": 0.788
       },
       {
-        "feature": "aqi",
-        "mean_abs_shap": 0.02547,
-        "local_shap": 0.0,
-        "feature_value": 89.0
-      },
-      {
-        "feature": "wind_speed_kmh_roll_mean_24h",
-        "mean_abs_shap": 0.02422,
-        "local_shap": 0.0,
-        "feature_value": 12.3292
-      },
-      {
-        "feature": "aqi_lag_12h",
-        "mean_abs_shap": 0.02341,
-        "local_shap": 0.0,
-        "feature_value": 74.0
-      },
-      {
-        "feature": "pm2_5_lag_6h",
-        "mean_abs_shap": 0.02333,
-        "local_shap": 0.0,
-        "feature_value": 35.9
-      },
-      {
-        "feature": "uv_index_lag_12h",
-        "mean_abs_shap": 0.02043,
+        "feature": "precipitation_mm_roll_mean_6h",
+        "mean_abs_shap": 0.0218,
         "local_shap": 0.0,
         "feature_value": 0.0
       },
       {
-        "feature": "rain_probability_pct_roll_mean_6h",
-        "mean_abs_shap": 0.01999,
+        "feature": "humidity_pct_lag_3h",
+        "mean_abs_shap": 0.02001,
         "local_shap": 0.0,
-        "feature_value": 14.8167
+        "feature_value": 22.0
       },
       {
         "feature": "wind_speed_kmh_roc_3h",
-        "mean_abs_shap": 0.01777,
+        "mean_abs_shap": 0.01925,
         "local_shap": 0.0,
-        "feature_value": -3.4
+        "feature_value": 0.4
+      },
+      {
+        "feature": "uv_index",
+        "mean_abs_shap": 0.01746,
+        "local_shap": 0.0,
+        "feature_value": 0.0
+      },
+      {
+        "feature": "wind_speed_kmh_roll_mean_24h",
+        "mean_abs_shap": 0.01718,
+        "local_shap": 0.0,
+        "feature_value": 10.4875
+      },
+      {
+        "feature": "pm25_pm10_ratio",
+        "mean_abs_shap": 0.01517,
+        "local_shap": 0.0,
+        "feature_value": 0.9813
+      },
+      {
+        "feature": "rain_probability_pct_lag_6h",
+        "mean_abs_shap": 0.01324,
+        "local_shap": 0.0,
+        "feature_value": 25.0
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "temperature_c > 21.88",
-        "weight": 7.51235
-      },
-      {
         "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": 2.57873
-      },
-      {
-        "rule": "precipitation_mm_lag_24h <= 0.00",
-        "weight": 1.73506
-      },
-      {
-        "rule": "precipitation_mm <= 0.00",
-        "weight": -0.94787
-      },
-      {
-        "rule": "precipitation_mm_lag_6h <= 0.00",
-        "weight": 0.88838
-      },
-      {
-        "rule": "precipitation_mm_lag_3h <= 0.00",
-        "weight": -0.79549
+        "weight": 3.49178
       },
       {
         "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": -0.77648
+        "weight": -3.11019
       },
       {
-        "rule": "11.00 < hour_pkt <= 17.00",
-        "weight": -0.64416
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": 1.81463
       },
       {
-        "rule": "aqi_lag_3h <= 92.00",
-        "weight": 0.52863
+        "rule": "precipitation_mm_lag_6h <= 0.00",
+        "weight": 1.63532
       },
       {
-        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": 0.51039
+        "rule": "15.12 < temperature_c <= 18.30",
+        "weight": -1.54078
       },
       {
-        "rule": "uv_index_lag_1h > 4.44",
-        "weight": -0.38413
+        "rule": "precipitation_mm <= 0.00",
+        "weight": -1.24568
+      },
+      {
+        "rule": "rain_probability_pct_roc_3h > 0.00",
+        "weight": -1.2116
+      },
+      {
+        "rule": "-7.47 < pm2_5_roc_3h <= -1.05",
+        "weight": -0.86128
+      },
+      {
+        "rule": "1.50 < humidity_pct_roc_3h <= 6.00",
+        "weight": -0.67772
       },
       {
         "rule": "precipitation_mm_roc_1h <= 0.00",
-        "weight": -0.01459
+        "weight": 0.55485
+      },
+      {
+        "rule": "precipitation_mm_lag_12h <= 0.00",
+        "weight": 0.52067
+      },
+      {
+        "rule": "rain_probability_pct_lag_24h > 0.15",
+        "weight": -0.49938
       }
     ]
   },
@@ -263,129 +263,129 @@
     "target": "precipitation_mm",
     "model_name": "ridge",
     "model_version": "v223",
-    "predicted_value": 0.004,
+    "predicted_value": 0.003,
     "shap_top_features": [
       {
-        "feature": "rain_probability_pct_lag_24h",
+        "feature": "rain_probability_pct_lag_1h",
         "mean_abs_shap": 0.00111,
-        "local_shap": -0.00278,
-        "feature_value": 24.5
+        "local_shap": 0.00407,
+        "feature_value": 23.5
       },
       {
         "feature": "uv_index_lag_24h",
-        "mean_abs_shap": 0.00109,
-        "local_shap": 0.00153,
-        "feature_value": 6.13
-      },
-      {
-        "feature": "wind_u",
-        "mean_abs_shap": 0.00088,
-        "local_shap": -0.00062,
-        "feature_value": -5.1777
+        "mean_abs_shap": 0.00108,
+        "local_shap": -0.00089,
+        "feature_value": 0.0
       },
       {
         "feature": "uv_index_lag_1h",
         "mean_abs_shap": 0.00085,
-        "local_shap": 0.00149,
-        "feature_value": 7.08
+        "local_shap": -0.00068,
+        "feature_value": 0.0
       },
       {
         "feature": "uv_index",
-        "mean_abs_shap": 0.00084,
-        "local_shap": 0.00127,
-        "feature_value": 6.37
+        "mean_abs_shap": 0.00083,
+        "local_shap": -0.00068,
+        "feature_value": 0.0
+      },
+      {
+        "feature": "wind_u",
+        "mean_abs_shap": 0.0008,
+        "local_shap": -0.00087,
+        "feature_value": -7.5329
       },
       {
         "feature": "hour_cos",
-        "mean_abs_shap": 0.00071,
-        "local_shap": 0.00083,
-        "feature_value": -0.7071
+        "mean_abs_shap": 0.00079,
+        "local_shap": -0.00114,
+        "feature_value": 0.9659
+      },
+      {
+        "feature": "rain_probability_pct_lag_24h",
+        "mean_abs_shap": 0.00074,
+        "local_shap": -0.00307,
+        "feature_value": 25.0
       },
       {
         "feature": "wind_dir_sin_lag_6h",
-        "mean_abs_shap": 0.0007,
-        "local_shap": -0.00102,
-        "feature_value": 0.7986
-      },
-      {
-        "feature": "uv_index_roll_mean_6h",
-        "mean_abs_shap": 0.00068,
-        "local_shap": 0.00128,
-        "feature_value": 6.4433
+        "mean_abs_shap": 0.00072,
+        "local_shap": -0.00091,
+        "feature_value": 0.7431
       },
       {
         "feature": "temperature_c_roc_6h",
-        "mean_abs_shap": 0.00066,
-        "local_shap": -0.00128,
-        "feature_value": 9.9
+        "mean_abs_shap": 0.0007,
+        "local_shap": 0.00087,
+        "feature_value": -6.5
+      },
+      {
+        "feature": "uv_index_roll_mean_6h",
+        "mean_abs_shap": 0.00063,
+        "local_shap": -0.00059,
+        "feature_value": 0.065
       },
       {
         "feature": "day_of_week",
-        "mean_abs_shap": 0.00062,
-        "local_shap": 5e-05,
+        "mean_abs_shap": 0.00059,
+        "local_shap": 0.00021,
         "feature_value": 3.0
       },
       {
-        "feature": "rain_probability_pct_lag_1h",
-        "mean_abs_shap": 0.00062,
-        "local_shap": 0.00188,
-        "feature_value": 11.0
-      },
-      {
-        "feature": "uv_index_lag_3h",
-        "mean_abs_shap": 0.00061,
-        "local_shap": 0.00118,
-        "feature_value": 7.3
+        "feature": "uv_index_roc_6h",
+        "mean_abs_shap": 0.00056,
+        "local_shap": -0.00042,
+        "feature_value": -2.29
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "rain_probability_pct_roc_1h <= 0.00",
-        "weight": 0.00655
+        "rule": "rain_probability_pct_roc_1h > 0.00",
+        "weight": -0.00567
       },
       {
-        "rule": "rain_probability_pct_lag_1h > 0.15",
-        "weight": 0.0028
+        "rule": "rain_probability_pct_lag_1h > 0.20",
+        "weight": 0.00282
       },
       {
-        "rule": "precipitation_mm <= 0.00",
-        "weight": -0.00253
+        "rule": "rain_probability_pct_roc_3h > 0.00",
+        "weight": 0.00232
+      },
+      {
+        "rule": "wind_u <= -4.64",
+        "weight": -0.0023
       },
       {
         "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 0.00249
-      },
-      {
-        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": 0.00242
-      },
-      {
-        "rule": "uv_index_lag_24h > 4.44",
-        "weight": 0.0022
-      },
-      {
-        "rule": "wind_u <= -3.65",
-        "weight": -0.00211
-      },
-      {
-        "rule": "rain_probability_pct_lag_24h > 0.15",
-        "weight": -0.00178
-      },
-      {
-        "rule": "uv_index > 4.46",
-        "weight": 0.00175
+        "weight": 0.00186
       },
       {
         "rule": "precipitation_mm_lag_12h <= 0.00",
-        "weight": 0.00175
+        "weight": 0.00158
+      },
+      {
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": 0.00153
+      },
+      {
+        "rule": "uv_index_lag_1h <= 0.00",
+        "weight": -0.00142
+      },
+      {
+        "rule": "is_weekend <= 0.00",
+        "weight": 0.00091
       },
       {
         "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": 0.00164
+        "weight": -0.00069
       },
       {
-        "rule": "temperature_c_roc_6h > 4.67",
-        "weight": -0.00162
+        "rule": "precipitation_mm_lag_3h <= 0.00",
+        "weight": 0.00032
+      },
+      {
+        "rule": "precipitation_mm <= 0.00",
+        "weight": -0.0001
       }
     ]
   },
@@ -393,129 +393,129 @@
     "target": "rain_probability_pct",
     "model_name": "ridge",
     "model_version": "v183",
-    "predicted_value": 11.154,
+    "predicted_value": 9.812,
     "shap_top_features": [
       {
-        "feature": "pm10",
-        "mean_abs_shap": 0.72595,
-        "local_shap": 0.77354,
-        "feature_value": 22.6
+        "feature": "cloud_cover_pct",
+        "mean_abs_shap": 0.95411,
+        "local_shap": 3.61267,
+        "feature_value": 98.0
       },
       {
         "feature": "uv_index_lag_24h",
-        "mean_abs_shap": 0.68599,
-        "local_shap": 0.96586,
-        "feature_value": 6.13
+        "mean_abs_shap": 0.68203,
+        "local_shap": -0.5607,
+        "feature_value": 0.0
+      },
+      {
+        "feature": "pm10",
+        "mean_abs_shap": 0.62014,
+        "local_shap": 0.31633,
+        "feature_value": 32.1
       },
       {
         "feature": "dow_sin",
-        "mean_abs_shap": 0.66048,
-        "local_shap": 0.46727,
+        "mean_abs_shap": 0.6113,
+        "local_shap": 0.40592,
         "feature_value": 0.4339
       },
       {
-        "feature": "cloud_cover_pct",
-        "mean_abs_shap": 0.53967,
-        "local_shap": 1.40046,
-        "feature_value": 40.0
-      },
-      {
         "feature": "hour_cos",
-        "mean_abs_shap": 0.52448,
-        "local_shap": 0.61084,
-        "feature_value": -0.7071
-      },
-      {
-        "feature": "wind_speed_kmh_lag_24h",
-        "mean_abs_shap": 0.45076,
-        "local_shap": 2.03028,
-        "feature_value": 18.3
+        "mean_abs_shap": 0.58119,
+        "local_shap": -0.8431,
+        "feature_value": 0.9659
       },
       {
         "feature": "temperature_c_roll_std_24h",
-        "mean_abs_shap": 0.44977,
-        "local_shap": 0.04423,
-        "feature_value": 3.6203
+        "mean_abs_shap": 0.56364,
+        "local_shap": -0.56117,
+        "feature_value": 4.1517
       },
       {
         "feature": "rain_probability_pct_roll_std_24h",
-        "mean_abs_shap": 0.44305,
-        "local_shap": -0.43062,
-        "feature_value": 8.1767
-      },
-      {
-        "feature": "wind_dir_sin_lag_24h",
-        "mean_abs_shap": 0.43804,
-        "local_shap": 0.84359,
-        "feature_value": 0.848
+        "mean_abs_shap": 0.49676,
+        "local_shap": -0.36244,
+        "feature_value": 8.2296
       },
       {
         "feature": "temperature_c_roc_6h",
-        "mean_abs_shap": 0.43557,
-        "local_shap": -0.84413,
-        "feature_value": 9.9
+        "mean_abs_shap": 0.45848,
+        "local_shap": 0.57559,
+        "feature_value": -6.5
       },
       {
-        "feature": "day_of_week",
-        "mean_abs_shap": 0.42491,
-        "local_shap": 0.03214,
-        "feature_value": 3.0
+        "feature": "wind_dir_sin_lag_24h",
+        "mean_abs_shap": 0.45717,
+        "local_shap": 0.70433,
+        "feature_value": 0.788
+      },
+      {
+        "feature": "wind_speed_kmh_lag_24h",
+        "mean_abs_shap": 0.42633,
+        "local_shap": 1.26391,
+        "feature_value": 14.5
+      },
+      {
+        "feature": "uv_index_lag_1h",
+        "mean_abs_shap": 0.41836,
+        "local_shap": -0.33558,
+        "feature_value": 0.0
       },
       {
         "feature": "uv_index",
-        "mean_abs_shap": 0.41978,
-        "local_shap": 0.63348,
-        "feature_value": 6.37
+        "mean_abs_shap": 0.41354,
+        "local_shap": -0.33967,
+        "feature_value": 0.0
       }
     ],
     "lime_local_explanation": [
       {
         "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": 2.48771
-      },
-      {
-        "rule": "cloud_cover_pct > 0.75",
-        "weight": 2.19449
+        "weight": 2.73521
       },
       {
         "rule": "precipitation_mm_lag_12h <= 0.00",
-        "weight": 2.09288
+        "weight": 2.60793
       },
       {
-        "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 1.98583
+        "rule": "cloud_cover_pct > 1.75",
+        "weight": 2.15702
       },
       {
         "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": 1.89679
+        "weight": 2.05338
       },
       {
-        "rule": "aqi_roll_std_24h > 7.29",
-        "weight": 1.73468
+        "rule": "wind_speed_kmh_lag_24h > 10.10",
+        "weight": 1.5048
       },
       {
-        "rule": "pm10 <= 27.97",
-        "weight": 1.71627
+        "rule": "temperature_c_roc_6h <= -4.30",
+        "weight": 1.41054
       },
       {
-        "rule": "precipitation_mm <= 0.00",
-        "weight": -1.62409
+        "rule": "precipitation_mm_roc_6h <= 0.00",
+        "weight": 1.29124
       },
       {
-        "rule": "hour_cos <= -0.71",
-        "weight": 1.51015
+        "rule": "rain_probability_pct_roll_std_24h > 7.10",
+        "weight": -1.24799
       },
       {
-        "rule": "wind_speed_kmh_lag_24h > 9.67",
-        "weight": 1.32677
+        "rule": "precipitation_mm_roc_1h <= 0.00",
+        "weight": -0.73789
       },
       {
         "rule": "precipitation_mm_lag_24h <= 0.00",
-        "weight": 1.09999
+        "weight": 0.24051
+      },
+      {
+        "rule": "precipitation_mm_lag_6h <= 0.00",
+        "weight": -0.12069
       },
       {
         "rule": "precipitation_mm_lag_3h <= 0.00",
-        "weight": -0.50421
+        "weight": -0.07921
       }
     ]
   },
@@ -523,129 +523,129 @@
     "target": "humidity_pct",
     "model_name": "ridge",
     "model_version": "v178",
-    "predicted_value": 24.862,
+    "predicted_value": 34.572,
     "shap_top_features": [
       {
         "feature": "humidity_pct",
-        "mean_abs_shap": 7.29042,
-        "local_shap": -19.70944,
-        "feature_value": 11.0
+        "mean_abs_shap": 8.98449,
+        "local_shap": -6.00818,
+        "feature_value": 26.0
       },
       {
         "feature": "o3",
-        "mean_abs_shap": 1.61316,
+        "mean_abs_shap": 1.86805,
         "local_shap": 0.0,
-        "feature_value": 113.0
+        "feature_value": 54.0
       },
       {
         "feature": "wind_u",
-        "mean_abs_shap": 1.59553,
-        "local_shap": 0.0,
-        "feature_value": -5.1777
-      },
-      {
-        "feature": "dew_point_c",
-        "mean_abs_shap": 1.12903,
-        "local_shap": 0.0,
-        "feature_value": -7.76
+        "mean_abs_shap": 1.56929,
+        "local_shap": -3.67723,
+        "feature_value": -7.5329
       },
       {
         "feature": "temperature_c_lag_12h",
-        "mean_abs_shap": 1.03299,
+        "mean_abs_shap": 1.10159,
         "local_shap": 0.0,
-        "feature_value": 14.3
+        "feature_value": 19.7
       },
       {
-        "feature": "hour_sin",
-        "mean_abs_shap": 0.67567,
+        "feature": "dew_point_c",
+        "mean_abs_shap": 0.94817,
         "local_shap": 0.0,
-        "feature_value": -0.7071
+        "feature_value": -2.3157
       },
       {
-        "feature": "aqi_lag_12h",
-        "mean_abs_shap": 0.56443,
+        "feature": "wind_speed_kmh",
+        "mean_abs_shap": 0.91291,
         "local_shap": 0.0,
-        "feature_value": 74.0
+        "feature_value": 10.3
       },
       {
-        "feature": "pm2_5_lag_6h",
-        "mean_abs_shap": 0.54312,
+        "feature": "day_of_week",
+        "mean_abs_shap": 0.6028,
         "local_shap": 0.0,
-        "feature_value": 35.9
+        "feature_value": 3.0
       },
       {
-        "feature": "humidity_pct_roc_1h",
-        "mean_abs_shap": 0.47489,
+        "feature": "aqi_roc_6h",
+        "mean_abs_shap": 0.59746,
         "local_shap": 0.0,
-        "feature_value": -1.0
+        "feature_value": 1.0
       },
       {
-        "feature": "wind_speed_kmh_lag_6h",
-        "mean_abs_shap": 0.44297,
+        "feature": "rain_probability_pct_roc_3h",
+        "mean_abs_shap": 0.56239,
         "local_shap": 0.0,
-        "feature_value": 9.6
+        "feature_value": 17.7
+      },
+      {
+        "feature": "pm10",
+        "mean_abs_shap": 0.49089,
+        "local_shap": 0.0,
+        "feature_value": 32.1
       },
       {
         "feature": "dow_sin",
-        "mean_abs_shap": 0.43047,
+        "mean_abs_shap": 0.48621,
         "local_shap": 0.0,
         "feature_value": 0.4339
       },
       {
-        "feature": "rain_probability_pct_roc_1h",
-        "mean_abs_shap": 0.36751,
+        "feature": "pm2_5",
+        "mean_abs_shap": 0.45802,
         "local_shap": 0.0,
-        "feature_value": -1.0
+        "feature_value": 31.5
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "humidity_pct <= 24.00",
-        "weight": -22.39726
-      },
-      {
         "rule": "precipitation_mm_roc_1h <= 0.00",
-        "weight": -11.97197
+        "weight": -12.51777
       },
       {
-        "rule": "precipitation_mm_lag_24h <= 0.00",
-        "weight": 9.92628
+        "rule": "wind_u <= -4.64",
+        "weight": -8.4497
       },
       {
-        "rule": "precipitation_mm_lag_3h <= 0.00",
-        "weight": -9.39901
+        "rule": "23.25 < humidity_pct <= 29.50",
+        "weight": -7.40015
       },
       {
-        "rule": "precipitation_mm_lag_6h <= 0.00",
-        "weight": -8.24309
-      },
-      {
-        "rule": "dew_point_c <= -4.79",
-        "weight": 7.87332
-      },
-      {
-        "rule": "o3 > 89.75",
-        "weight": -7.14595
-      },
-      {
-        "rule": "wind_u <= -3.65",
-        "weight": -6.98877
-      },
-      {
-        "rule": "rain_probability_pct_roll_std_24h > 5.68",
-        "weight": -6.78275
+        "rule": "rain_probability_pct_roll_std_24h > 7.10",
+        "weight": -7.0928
       },
       {
         "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 6.24218
+        "weight": 5.45127
       },
       {
-        "rule": "wind_speed_kmh_lag_24h > 9.67",
-        "weight": 5.88422
+        "rule": "humidity_pct_lag_12h <= 24.00",
+        "weight": 5.41318
+      },
+      {
+        "rule": "precipitation_mm <= 0.00",
+        "weight": 5.18642
+      },
+      {
+        "rule": "rain_probability_pct_roll_mean_24h > 4.14",
+        "weight": 4.82831
       },
       {
         "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": 3.97561
+        "weight": -3.34046
+      },
+      {
+        "rule": "precipitation_mm_lag_6h <= 0.00",
+        "weight": -2.51599
+      },
+      {
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": 1.33086
+      },
+      {
+        "rule": "precipitation_mm_roc_3h <= 0.00",
+        "weight": 1.24363
       }
     ]
   },
@@ -653,129 +653,129 @@
     "target": "uv_index",
     "model_name": "random_forest",
     "model_version": "v209",
-    "predicted_value": 6.328,
+    "predicted_value": 0.0,
     "shap_top_features": [
       {
         "feature": "uv_index",
-        "mean_abs_shap": 2.18654,
-        "local_shap": 3.18642,
-        "feature_value": 6.37
+        "mean_abs_shap": 2.14743,
+        "local_shap": -1.75084,
+        "feature_value": 0.0
       },
       {
         "feature": "uv_index_lag_24h",
-        "mean_abs_shap": 0.60498,
-        "local_shap": 0.927,
-        "feature_value": 6.13
+        "mean_abs_shap": 0.60672,
+        "local_shap": -0.45805,
+        "feature_value": 0.0
       },
       {
         "feature": "uv_index_roc_6h",
-        "mean_abs_shap": 0.00782,
-        "local_shap": -0.01011,
-        "feature_value": 4.3
-      },
-      {
-        "feature": "pm2_5_roll_mean_6h",
-        "mean_abs_shap": 0.00523,
-        "local_shap": 0.00299,
-        "feature_value": 26.8167
+        "mean_abs_shap": 0.00743,
+        "local_shap": -0.007,
+        "feature_value": -2.29
       },
       {
         "feature": "temperature_c_lag_12h",
-        "mean_abs_shap": 0.00476,
-        "local_shap": -0.01494,
-        "feature_value": 14.3
+        "mean_abs_shap": 0.00571,
+        "local_shap": 0.00314,
+        "feature_value": 19.7
+      },
+      {
+        "feature": "pm2_5_roll_mean_6h",
+        "mean_abs_shap": 0.00468,
+        "local_shap": 0.00124,
+        "feature_value": 34.75
       },
       {
         "feature": "humidity_pct_roc_6h",
-        "mean_abs_shap": 0.00398,
-        "local_shap": -0.0002,
-        "feature_value": -21.0
-      },
-      {
-        "feature": "uv_index_lag_6h",
-        "mean_abs_shap": 0.00328,
-        "local_shap": 0.00047,
-        "feature_value": 2.07
-      },
-      {
-        "feature": "uv_index_lag_1h",
-        "mean_abs_shap": 0.00295,
-        "local_shap": 0.00122,
-        "feature_value": 7.08
+        "mean_abs_shap": 0.00381,
+        "local_shap": -0.00408,
+        "feature_value": 14.0
       },
       {
         "feature": "aqi_lag_12h",
-        "mean_abs_shap": 0.00273,
-        "local_shap": 0.0001,
-        "feature_value": 74.0
+        "mean_abs_shap": 0.00367,
+        "local_shap": 0.0007,
+        "feature_value": 86.0
       },
       {
-        "feature": "pm2_5_lag_3h",
-        "mean_abs_shap": 0.00259,
-        "local_shap": 0.00185,
-        "feature_value": 27.4
-      },
-      {
-        "feature": "pm2_5_roll_mean_24h",
-        "mean_abs_shap": 0.00239,
-        "local_shap": 0.0006,
-        "feature_value": 29.9208
+        "feature": "uv_index_lag_6h",
+        "mean_abs_shap": 0.00319,
+        "local_shap": -0.00037,
+        "feature_value": 2.29
       },
       {
         "feature": "rain_probability_pct_lag_1h",
-        "mean_abs_shap": 0.00225,
-        "local_shap": 0.00095,
-        "feature_value": 11.0
+        "mean_abs_shap": 0.00294,
+        "local_shap": 0.00362,
+        "feature_value": 23.5
+      },
+      {
+        "feature": "uv_index_lag_1h",
+        "mean_abs_shap": 0.00291,
+        "local_shap": -0.00335,
+        "feature_value": 0.0
+      },
+      {
+        "feature": "wind_dir_cos_lag_6h",
+        "mean_abs_shap": 0.00276,
+        "local_shap": 0.00055,
+        "feature_value": 0.6691
+      },
+      {
+        "feature": "pm2_5_lag_3h",
+        "mean_abs_shap": 0.00255,
+        "local_shap": 0.00051,
+        "feature_value": 36.9
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "uv_index > 4.46",
-        "weight": 4.69096
+        "rule": "uv_index <= 0.00",
+        "weight": -3.43274
       },
       {
-        "rule": "uv_index_lag_24h > 4.44",
-        "weight": 1.32007
-      },
-      {
-        "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 0.44023
-      },
-      {
-        "rule": "precipitation_mm_lag_12h <= 0.00",
-        "weight": 0.37047
-      },
-      {
-        "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": -0.35057
-      },
-      {
-        "rule": "precipitation_mm_roc_1h <= 0.00",
-        "weight": -0.24313
-      },
-      {
-        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": -0.23334
-      },
-      {
-        "rule": "aqi_lag_1h <= 92.00",
-        "weight": 0.2318
-      },
-      {
-        "rule": "precipitation_mm <= 0.00",
-        "weight": -0.21632
+        "rule": "uv_index_lag_24h <= 0.00",
+        "weight": -0.9346
       },
       {
         "rule": "precipitation_mm_lag_6h <= 0.00",
-        "weight": -0.20935
+        "weight": 0.87753
       },
       {
-        "rule": "precipitation_mm_lag_3h <= 0.00",
-        "weight": 0.19204
+        "rule": "precipitation_mm_roc_1h <= 0.00",
+        "weight": 0.75483
       },
       {
-        "rule": "pm2_5_lag_24h <= 24.80",
-        "weight": -0.13859
+        "rule": "precipitation_mm_roc_3h <= 0.00",
+        "weight": 0.6551
+      },
+      {
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": 0.59569
+      },
+      {
+        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
+        "weight": -0.37513
+      },
+      {
+        "rule": "wind_dir_cos_lag_1h <= 0.59",
+        "weight": -0.35882
+      },
+      {
+        "rule": "-1.00 < aqi_roc_3h <= 1.00",
+        "weight": -0.33792
+      },
+      {
+        "rule": "rain_probability_pct_lag_6h > 0.15",
+        "weight": -0.32321
+      },
+      {
+        "rule": "uv_index_lag_1h <= 0.00",
+        "weight": -0.25106
+      },
+      {
+        "rule": "precipitation_mm_lag_12h <= 0.00",
+        "weight": 0.07542
       }
     ]
   },
@@ -783,259 +783,259 @@
     "target": "wind_speed_kmh",
     "model_name": "random_forest",
     "model_version": "v89",
-    "predicted_value": 7.738,
+    "predicted_value": 7.503,
     "shap_top_features": [
       {
         "feature": "wind_speed_kmh",
-        "mean_abs_shap": 1.02427,
-        "local_shap": -0.57949,
-        "feature_value": 6.4
-      },
-      {
-        "feature": "uv_index_roc_1h",
-        "mean_abs_shap": 0.17966,
-        "local_shap": 0.75942,
-        "feature_value": -0.71
+        "mean_abs_shap": 1.09544,
+        "local_shap": -0.22789,
+        "feature_value": 10.3
       },
       {
         "feature": "wind_u",
-        "mean_abs_shap": 0.13228,
-        "local_shap": -0.07731,
-        "feature_value": -5.1777
+        "mean_abs_shap": 0.14873,
+        "local_shap": -0.06162,
+        "feature_value": -7.5329
+      },
+      {
+        "feature": "uv_index_roc_1h",
+        "mean_abs_shap": 0.1448,
+        "local_shap": -0.13649,
+        "feature_value": 0.0
       },
       {
         "feature": "humidity_pct_lag_12h",
-        "mean_abs_shap": 0.11908,
-        "local_shap": -0.09354,
-        "feature_value": 33.0
+        "mean_abs_shap": 0.1252,
+        "local_shap": -0.06313,
+        "feature_value": 23.0
       },
       {
         "feature": "rain_probability_pct_roll_std_24h",
-        "mean_abs_shap": 0.10737,
-        "local_shap": -0.14668,
-        "feature_value": 8.1767
+        "mean_abs_shap": 0.11112,
+        "local_shap": -0.19507,
+        "feature_value": 8.2296
       },
       {
         "feature": "uv_index_roll_mean_24h",
-        "mean_abs_shap": 0.09953,
-        "local_shap": -0.05531,
-        "feature_value": 1.9867
-      },
-      {
-        "feature": "surface_pressure_hpa",
-        "mean_abs_shap": 0.09163,
-        "local_shap": 0.03054,
-        "feature_value": 1016.3
+        "mean_abs_shap": 0.10736,
+        "local_shap": -0.07911,
+        "feature_value": 2.0213
       },
       {
         "feature": "temperature_c_roc_1h",
-        "mean_abs_shap": 0.08387,
-        "local_shap": -0.09706,
-        "feature_value": 0.6
+        "mean_abs_shap": 0.09671,
+        "local_shap": 0.07855,
+        "feature_value": -0.8
+      },
+      {
+        "feature": "surface_pressure_hpa",
+        "mean_abs_shap": 0.09421,
+        "local_shap": 0.09797,
+        "feature_value": 1018.3
       },
       {
         "feature": "aqi_roll_std_24h",
-        "mean_abs_shap": 0.0767,
-        "local_shap": -0.08739,
-        "feature_value": 9.7579
+        "mean_abs_shap": 0.07876,
+        "local_shap": -0.08597,
+        "feature_value": 7.0679
       },
       {
         "feature": "pm25_pm10_ratio",
-        "mean_abs_shap": 0.07189,
-        "local_shap": -0.05801,
-        "feature_value": 0.9602
+        "mean_abs_shap": 0.07286,
+        "local_shap": -0.07206,
+        "feature_value": 0.9813
       },
       {
-        "feature": "pm10",
-        "mean_abs_shap": 0.06639,
-        "local_shap": 0.14509,
-        "feature_value": 22.6
+        "feature": "uv_index_roll_std_24h",
+        "mean_abs_shap": 0.0667,
+        "local_shap": -0.04152,
+        "feature_value": 2.8895
       },
       {
         "feature": "wind_dir_cos_lag_24h",
-        "mean_abs_shap": 0.06638,
-        "local_shap": -0.0702,
-        "feature_value": 0.5299
+        "mean_abs_shap": 0.06377,
+        "local_shap": -0.05848,
+        "feature_value": 0.6157
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "wind_speed_kmh <= 6.80",
-        "weight": -0.93624
-      },
-      {
         "rule": "precipitation_mm_lag_6h <= 0.00",
-        "weight": 0.40742
-      },
-      {
-        "rule": "precipitation_mm_lag_24h <= 0.00",
-        "weight": 0.35855
-      },
-      {
-        "rule": "rain_probability_pct_roll_std_24h > 5.68",
-        "weight": -0.30194
-      },
-      {
-        "rule": "precipitation_mm_lag_3h <= 0.00",
-        "weight": 0.26916
-      },
-      {
-        "rule": "uv_index_roc_1h <= 0.00",
-        "weight": 0.2475
-      },
-      {
-        "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": 0.23123
-      },
-      {
-        "rule": "dow_cos <= -0.22",
-        "weight": -0.18395
-      },
-      {
-        "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 0.16702
+        "weight": 0.54138
       },
       {
         "rule": "precipitation_mm_roc_1h <= 0.00",
-        "weight": -0.14442
-      },
-      {
-        "rule": "precipitation_mm <= 0.00",
-        "weight": 0.11608
+        "weight": 0.33132
       },
       {
         "rule": "precipitation_mm_lag_12h <= 0.00",
-        "weight": 0.07291
+        "weight": 0.32734
+      },
+      {
+        "rule": "precipitation_mm_lag_3h <= 0.00",
+        "weight": 0.32436
+      },
+      {
+        "rule": "rain_probability_pct_roll_std_24h > 7.10",
+        "weight": -0.3098
+      },
+      {
+        "rule": "dow_cos <= -0.22",
+        "weight": -0.28989
+      },
+      {
+        "rule": "4.53 < aqi_roll_std_24h <= 7.29",
+        "weight": 0.28423
+      },
+      {
+        "rule": "precipitation_mm <= 0.00",
+        "weight": 0.27422
+      },
+      {
+        "rule": "humidity_pct_lag_6h <= 24.00",
+        "weight": 0.26944
+      },
+      {
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": 0.19559
+      },
+      {
+        "rule": "precipitation_mm_roc_6h <= 0.00",
+        "weight": 0.17842
+      },
+      {
+        "rule": "precipitation_mm_roc_3h <= 0.00",
+        "weight": 0.15059
       }
     ]
   },
   "wind_direction_deg": {
     "target": "wind_direction_deg",
     "model_name": "random_forest",
-    "model_version": "v234",
-    "predicted_value": 0.382,
+    "model_version": "v239",
+    "predicted_value": 0.536,
     "shap_top_features": [
       {
         "feature": "wind_dir_sin",
-        "mean_abs_shap": 0.34161,
-        "local_shap": 0.46546,
-        "feature_value": 0.809
+        "mean_abs_shap": 0.34418,
+        "local_shap": 0.35373,
+        "feature_value": 0.7314
       },
       {
         "feature": "wind_direction_deg",
-        "mean_abs_shap": 0.03876,
+        "mean_abs_shap": 0.03472,
         "local_shap": 0.0,
-        "feature_value": 54.0
+        "feature_value": 47.0
       },
       {
-        "feature": "aqi_roll_mean_24h",
-        "mean_abs_shap": 0.0205,
+        "feature": "rain_probability_pct",
+        "mean_abs_shap": 0.01578,
         "local_shap": 0.0,
-        "feature_value": 74.5
-      },
-      {
-        "feature": "wind_speed_kmh_lag_1h",
-        "mean_abs_shap": 0.02038,
-        "local_shap": 0.0,
-        "feature_value": 7.9
-      },
-      {
-        "feature": "humidity_pct_roll_mean_6h",
-        "mean_abs_shap": 0.01959,
-        "local_shap": 0.0,
-        "feature_value": 17.3333
-      },
-      {
-        "feature": "aqi_lag_3h",
-        "mean_abs_shap": 0.01937,
-        "local_shap": 0.0,
-        "feature_value": 87.0
-      },
-      {
-        "feature": "uv_index_roll_std_24h",
-        "mean_abs_shap": 0.01748,
-        "local_shap": 0.0,
-        "feature_value": 2.8614
-      },
-      {
-        "feature": "temperature_c_lag_1h",
-        "mean_abs_shap": 0.01738,
-        "local_shap": 0.0,
-        "feature_value": 24.1
+        "feature_value": 24.5
       },
       {
         "feature": "wind_u",
-        "mean_abs_shap": 0.01426,
-        "local_shap": -0.00961,
-        "feature_value": -5.1777
+        "mean_abs_shap": 0.01413,
+        "local_shap": 0.0,
+        "feature_value": -7.5329
+      },
+      {
+        "feature": "humidity_pct_lag_6h",
+        "mean_abs_shap": 0.01371,
+        "local_shap": 0.0,
+        "feature_value": 12.0
+      },
+      {
+        "feature": "wind_v",
+        "mean_abs_shap": 0.01369,
+        "local_shap": 0.0,
+        "feature_value": -7.0246
+      },
+      {
+        "feature": "pm25_pm10_ratio",
+        "mean_abs_shap": 0.01324,
+        "local_shap": 0.0,
+        "feature_value": 0.9813
       },
       {
         "feature": "temperature_c_roll_mean_24h",
-        "mean_abs_shap": 0.01312,
+        "mean_abs_shap": 0.01284,
         "local_shap": 0.0,
-        "feature_value": 17.375
+        "feature_value": 18.3375
       },
       {
-        "feature": "humidity_pct_roll_std_24h",
-        "mean_abs_shap": 0.01095,
+        "feature": "aqi_lag_24h",
+        "mean_abs_shap": 0.01239,
         "local_shap": 0.0,
-        "feature_value": 7.9162
+        "feature_value": 68.0
       },
       {
-        "feature": "pm2_5_roll_std_24h",
-        "mean_abs_shap": 0.01094,
-        "local_shap": -0.0142,
-        "feature_value": 4.8315
+        "feature": "wind_dir_cos",
+        "mean_abs_shap": 0.01062,
+        "local_shap": 0.0,
+        "feature_value": 0.682
+      },
+      {
+        "feature": "aqi_roll_std_24h",
+        "mean_abs_shap": 0.01049,
+        "local_shap": 0.0,
+        "feature_value": 7.0679
+      },
+      {
+        "feature": "wind_speed_kmh_roc_1h",
+        "mean_abs_shap": 0.00888,
+        "local_shap": 0.01146,
+        "feature_value": 1.3
       }
     ],
     "lime_local_explanation": [
       {
-        "rule": "wind_dir_sin > 0.58",
-        "weight": 0.71231
+        "rule": "wind_dir_sin > 0.64",
+        "weight": 0.73312
       },
       {
         "rule": "precipitation_mm_lag_12h <= 0.00",
-        "weight": -0.3327
+        "weight": -0.22696
       },
       {
         "rule": "precipitation_mm_roc_6h <= 0.00",
-        "weight": 0.21148
+        "weight": 0.16923
       },
       {
-        "rule": "precipitation_mm_roc_1h <= 0.00",
-        "weight": -0.1613
+        "rule": "32.00 < wind_direction_deg <= 61.00",
+        "weight": -0.14872
       },
       {
-        "rule": "30.00 < wind_direction_deg <= 62.00",
-        "weight": -0.14637
+        "rule": "wind_dir_cos_lag_24h <= 0.63",
+        "weight": 0.11033
       },
       {
-        "rule": "precipitation_mm <= 0.00",
-        "weight": 0.13904
+        "rule": "aqi_lag_12h <= 92.25",
+        "weight": -0.09871
       },
       {
-        "rule": "precipitation_mm_roll_mean_6h <= 0.00",
-        "weight": 0.11534
-      },
-      {
-        "rule": "wind_dir_cos_lag_24h <= 0.64",
-        "weight": 0.10818
-      },
-      {
-        "rule": "precipitation_mm_roc_3h <= 0.00",
-        "weight": 0.0862
-      },
-      {
-        "rule": "18.20 < temperature_c_lag_3h <= 21.88",
-        "weight": 0.07686
-      },
-      {
-        "rule": "temperature_c > 21.88",
-        "weight": 0.05275
+        "rule": "18.23 < temperature_c_roll_mean_24h <= 19.79",
+        "weight": -0.09438
       },
       {
         "rule": "precipitation_mm_lag_3h <= 0.00",
-        "weight": -0.02529
+        "weight": 0.09106
+      },
+      {
+        "rule": "21.92 < pm2_5_lag_12h <= 31.35",
+        "weight": 0.08457
+      },
+      {
+        "rule": "precipitation_mm_lag_6h <= 0.00",
+        "weight": -0.08419
+      },
+      {
+        "rule": "precipitation_mm <= 0.00",
+        "weight": 0.06483
+      },
+      {
+        "rule": "precipitation_mm_lag_24h <= 0.00",
+        "weight": -0.0544
       }
     ]
   }
